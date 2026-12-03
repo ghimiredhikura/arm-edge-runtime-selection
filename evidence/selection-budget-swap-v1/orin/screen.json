@@ -1,0 +1,1292 @@
+{
+  "seed": 97973,
+  "blocks": 1,
+  "warmup": 2,
+  "samples": 3,
+  "cases": [
+    [
+      "resnet18",
+      "onnxruntime"
+    ],
+    [
+      "resnet18",
+      "opencv"
+    ],
+    [
+      "resnet18",
+      "openvino"
+    ],
+    [
+      "resnet18",
+      "mnn"
+    ],
+    [
+      "resnet18",
+      "ncnn"
+    ],
+    [
+      "mobilenet_v3_small",
+      "onnxruntime"
+    ],
+    [
+      "mobilenet_v3_small",
+      "opencv"
+    ],
+    [
+      "mobilenet_v3_small",
+      "openvino"
+    ],
+    [
+      "mobilenet_v3_small",
+      "mnn"
+    ],
+    [
+      "mobilenet_v3_small",
+      "ncnn"
+    ],
+    [
+      "mobilenet_v3_small",
+      "litert"
+    ],
+    [
+      "mobilenet_v3_small",
+      "pytorch"
+    ],
+    [
+      "mobilenet_v3_small",
+      "executorch"
+    ],
+    [
+      "repvit_m0_9",
+      "onnxruntime"
+    ],
+    [
+      "repvit_m0_9",
+      "opencv"
+    ],
+    [
+      "repvit_m0_9",
+      "openvino"
+    ],
+    [
+      "repvit_m0_9",
+      "mnn"
+    ],
+    [
+      "repvit_m0_9",
+      "ncnn"
+    ],
+    [
+      "repvit_m0_9",
+      "litert"
+    ],
+    [
+      "repvit_m0_9",
+      "pytorch"
+    ],
+    [
+      "repvit_m0_9",
+      "executorch"
+    ]
+  ],
+  "rows": [
+    {
+      "model": "resnet18",
+      "engine": "mnn",
+      "threads": 4,
+      "block": 1,
+      "position": 1,
+      "setup_ns": 216183768,
+      "before": {
+        "temperatures_millideg_c": {
+          "thermal_zone0": "49375",
+          "thermal_zone1": "-256000",
+          "thermal_zone10": "38750",
+          "thermal_zone2": "-256000",
+          "thermal_zone3": "-256000",
+          "thermal_zone4": "-256000",
+          "thermal_zone5": "45000",
+          "thermal_zone6": "44375",
+          "thermal_zone7": "45468",
+          "thermal_zone8": "49375",
+          "thermal_zone9": "37000"
+        },
+        "frequencies_khz": {
+          "0": "2201600",
+          "1": "2201600",
+          "2": "2201600",
+          "3": "2201600"
+        }
+      },
+      "after": {
+        "temperatures_millideg_c": {
+          "thermal_zone0": "49343",
+          "thermal_zone1": "-256000",
+          "thermal_zone10": "38750",
+          "thermal_zone2": "-256000",
+          "thermal_zone3": "-256000",
+          "thermal_zone4": "-256000",
+          "thermal_zone5": "45000",
+          "thermal_zone6": "44406",
+          "thermal_zone7": "45656",
+          "thermal_zone8": "49343",
+          "thermal_zone9": "37000"
+        },
+        "frequencies_khz": {
+          "0": "2201600",
+          "1": "2201600",
+          "2": "2201600",
+          "3": "2201600"
+        }
+      },
+      "times": [
+        27198312,
+        27372489,
+        27434314
+      ],
+      "peak_rss_kib": 228860,
+      "worker_wall_ns": 562206354
+    },
+    {
+      "model": "mobilenet_v3_small",
+      "engine": "litert",
+      "threads": 4,
+      "block": 1,
+      "position": 2,
+      "setup_ns": 15454016,
+      "before": {
+        "temperatures_millideg_c": {
+          "thermal_zone0": "48718",
+          "thermal_zone1": "-256000",
+          "thermal_zone10": "38750",
+          "thermal_zone2": "-256000",
+          "thermal_zone3": "-256000",
+          "thermal_zone4": "-256000",
+          "thermal_zone5": "45000",
+          "thermal_zone6": "44375",
+          "thermal_zone7": "45468",
+          "thermal_zone8": "48843",
+          "thermal_zone9": "37000"
+        },
+        "frequencies_khz": {
+          "0": "2201600",
+          "1": "2201600",
+          "2": "2201600",
+          "3": "2201600"
+        }
+      },
+      "after": {
+        "temperatures_millideg_c": {
+          "thermal_zone0": "49281",
+          "thermal_zone1": "-256000",
+          "thermal_zone10": "38750",
+          "thermal_zone2": "-256000",
+          "thermal_zone3": "-256000",
+          "thermal_zone4": "-256000",
+          "thermal_zone5": "45031",
+          "thermal_zone6": "44593",
+          "thermal_zone7": "45437",
+          "thermal_zone8": "49281",
+          "thermal_zone9": "37000"
+        },
+        "frequencies_khz": {
+          "0": "2201600",
+          "1": "2201600",
+          "2": "2201600",
+          "3": "2201600"
+        }
+      },
+      "times": [
+        2407279,
+        2343374,
+        2361871
+      ],
+      "peak_rss_kib": 228860,
+      "worker_wall_ns": 235118797
+    },
+    {
+      "model": "repvit_m0_9",
+      "engine": "onnxruntime",
+      "threads": 4,
+      "block": 1,
+      "position": 3,
+      "setup_ns": 106808468,
+      "before": {
+        "temperatures_millideg_c": {
+          "thermal_zone0": "49031",
+          "thermal_zone1": "-256000",
+          "thermal_zone10": "38750",
+          "thermal_zone2": "-256000",
+          "thermal_zone3": "-256000",
+          "thermal_zone4": "-256000",
+          "thermal_zone5": "45062",
+          "thermal_zone6": "44468",
+          "thermal_zone7": "45500",
+          "thermal_zone8": "49031",
+          "thermal_zone9": "37000"
+        },
+        "frequencies_khz": {
+          "0": "2201600",
+          "1": "2201600",
+          "2": "2201600",
+          "3": "2201600"
+        }
+      },
+      "after": {
+        "temperatures_millideg_c": {
+          "thermal_zone0": "49093",
+          "thermal_zone1": "-256000",
+          "thermal_zone10": "38750",
+          "thermal_zone2": "-256000",
+          "thermal_zone3": "-256000",
+          "thermal_zone4": "-256000",
+          "thermal_zone5": "45093",
+          "thermal_zone6": "44437",
+          "thermal_zone7": "45656",
+          "thermal_zone8": "49281",
+          "thermal_zone9": "37000"
+        },
+        "frequencies_khz": {
+          "0": "2201600",
+          "1": "2201600",
+          "2": "2201600",
+          "3": "2201600"
+        }
+      },
+      "times": [
+        32481960,
+        32502280,
+        34230451
+      ],
+      "peak_rss_kib": 228860,
+      "worker_wall_ns": 507692097
+    },
+    {
+      "model": "repvit_m0_9",
+      "engine": "opencv",
+      "threads": 4,
+      "block": 1,
+      "position": 4,
+      "setup_ns": 133820859,
+      "before": {
+        "temperatures_millideg_c": {
+          "thermal_zone0": "49218",
+          "thermal_zone1": "-256000",
+          "thermal_zone10": "38750",
+          "thermal_zone2": "-256000",
+          "thermal_zone3": "-256000",
+          "thermal_zone4": "-256000",
+          "thermal_zone5": "45125",
+          "thermal_zone6": "44656",
+          "thermal_zone7": "45531",
+          "thermal_zone8": "49218",
+          "thermal_zone9": "37000"
+        },
+        "frequencies_khz": {
+          "0": "2201600",
+          "1": "2201600",
+          "2": "2201600",
+          "3": "2201600"
+        }
+      },
+      "after": {
+        "temperatures_millideg_c": {
+          "thermal_zone0": "49406",
+          "thermal_zone1": "-256000",
+          "thermal_zone10": "38750",
+          "thermal_zone2": "-256000",
+          "thermal_zone3": "-256000",
+          "thermal_zone4": "-256000",
+          "thermal_zone5": "45125",
+          "thermal_zone6": "44468",
+          "thermal_zone7": "45625",
+          "thermal_zone8": "49812",
+          "thermal_zone9": "37000"
+        },
+        "frequencies_khz": {
+          "0": "2201600",
+          "1": "2201600",
+          "2": "2201600",
+          "3": "2201600"
+        }
+      },
+      "times": [
+        25142779,
+        24993883,
+        24988378
+      ],
+      "peak_rss_kib": 228860,
+      "worker_wall_ns": 479803477
+    },
+    {
+      "model": "mobilenet_v3_small",
+      "engine": "executorch",
+      "threads": 4,
+      "block": 1,
+      "position": 5,
+      "setup_ns": 1602081418,
+      "before": {
+        "temperatures_millideg_c": {
+          "thermal_zone0": "48531",
+          "thermal_zone1": "-256000",
+          "thermal_zone10": "39000",
+          "thermal_zone2": "-256000",
+          "thermal_zone3": "-256000",
+          "thermal_zone4": "-256000",
+          "thermal_zone5": "45062",
+          "thermal_zone6": "44468",
+          "thermal_zone7": "45250",
+          "thermal_zone8": "48531",
+          "thermal_zone9": "37000"
+        },
+        "frequencies_khz": {
+          "0": "2201600",
+          "1": "2201600",
+          "2": "2201600",
+          "3": "2201600"
+        }
+      },
+      "after": {
+        "temperatures_millideg_c": {
+          "thermal_zone0": "48406",
+          "thermal_zone1": "-256000",
+          "thermal_zone10": "39000",
+          "thermal_zone2": "-256000",
+          "thermal_zone3": "-256000",
+          "thermal_zone4": "-256000",
+          "thermal_zone5": "45031",
+          "thermal_zone6": "44406",
+          "thermal_zone7": "45281",
+          "thermal_zone8": "48625",
+          "thermal_zone9": "37000"
+        },
+        "frequencies_khz": {
+          "0": "2201600",
+          "1": "2201600",
+          "2": "2201600",
+          "3": "2201600"
+        }
+      },
+      "times": [
+        3601943,
+        3041555,
+        2843697
+      ],
+      "peak_rss_kib": 269748,
+      "worker_wall_ns": 2508338153
+    },
+    {
+      "model": "repvit_m0_9",
+      "engine": "openvino",
+      "threads": 4,
+      "block": 1,
+      "position": 6,
+      "setup_ns": 810209069,
+      "before": {
+        "temperatures_millideg_c": {
+          "thermal_zone0": "49218",
+          "thermal_zone1": "-256000",
+          "thermal_zone10": "38750",
+          "thermal_zone2": "-256000",
+          "thermal_zone3": "-256000",
+          "thermal_zone4": "-256000",
+          "thermal_zone5": "45000",
+          "thermal_zone6": "44593",
+          "thermal_zone7": "45468",
+          "thermal_zone8": "49031",
+          "thermal_zone9": "37000"
+        },
+        "frequencies_khz": {
+          "0": "2201600",
+          "1": "2201600",
+          "2": "2201600",
+          "3": "2201600"
+        }
+      },
+      "after": {
+        "temperatures_millideg_c": {
+          "thermal_zone0": "49218",
+          "thermal_zone1": "-256000",
+          "thermal_zone10": "38750",
+          "thermal_zone2": "-256000",
+          "thermal_zone3": "-256000",
+          "thermal_zone4": "-256000",
+          "thermal_zone5": "45000",
+          "thermal_zone6": "44343",
+          "thermal_zone7": "45593",
+          "thermal_zone8": "49218",
+          "thermal_zone9": "37000"
+        },
+        "frequencies_khz": {
+          "0": "2201600",
+          "1": "2201600",
+          "2": "2201600",
+          "3": "2201600"
+        }
+      },
+      "times": [
+        25164348,
+        24607960,
+        24517048
+      ],
+      "peak_rss_kib": 228860,
+      "worker_wall_ns": 1233339683
+    },
+    {
+      "model": "mobilenet_v3_small",
+      "engine": "ncnn",
+      "threads": 4,
+      "block": 1,
+      "position": 7,
+      "setup_ns": 17707213,
+      "before": {
+        "temperatures_millideg_c": {
+          "thermal_zone0": "48812",
+          "thermal_zone1": "-256000",
+          "thermal_zone10": "39000",
+          "thermal_zone2": "-256000",
+          "thermal_zone3": "-256000",
+          "thermal_zone4": "-256000",
+          "thermal_zone5": "45187",
+          "thermal_zone6": "44406",
+          "thermal_zone7": "45250",
+          "thermal_zone8": "48812",
+          "thermal_zone9": "37000"
+        },
+        "frequencies_khz": {
+          "0": "2201600",
+          "1": "2201600",
+          "2": "2201600",
+          "3": "2201600"
+        }
+      },
+      "after": {
+        "temperatures_millideg_c": {
+          "thermal_zone0": "48843",
+          "thermal_zone1": "-256000",
+          "thermal_zone10": "39000",
+          "thermal_zone2": "-256000",
+          "thermal_zone3": "-256000",
+          "thermal_zone4": "-256000",
+          "thermal_zone5": "45187",
+          "thermal_zone6": "44468",
+          "thermal_zone7": "45281",
+          "thermal_zone8": "48843",
+          "thermal_zone9": "37000"
+        },
+        "frequencies_khz": {
+          "0": "2201600",
+          "1": "2201600",
+          "2": "2201600",
+          "3": "2201600"
+        }
+      },
+      "times": [
+        3771800,
+        3588694,
+        3584470
+      ],
+      "peak_rss_kib": 228860,
+      "worker_wall_ns": 244711079
+    },
+    {
+      "model": "repvit_m0_9",
+      "engine": "mnn",
+      "threads": 4,
+      "block": 1,
+      "position": 8,
+      "setup_ns": 44426515,
+      "before": {
+        "temperatures_millideg_c": {
+          "thermal_zone0": "49437",
+          "thermal_zone1": "-256000",
+          "thermal_zone10": "38750",
+          "thermal_zone2": "-256000",
+          "thermal_zone3": "-256000",
+          "thermal_zone4": "-256000",
+          "thermal_zone5": "45000",
+          "thermal_zone6": "44562",
+          "thermal_zone7": "45437",
+          "thermal_zone8": "49437",
+          "thermal_zone9": "37000"
+        },
+        "frequencies_khz": {
+          "0": "2201600",
+          "1": "2201600",
+          "2": "2201600",
+          "3": "2201600"
+        }
+      },
+      "after": {
+        "temperatures_millideg_c": {
+          "thermal_zone0": "49250",
+          "thermal_zone1": "-256000",
+          "thermal_zone10": "38750",
+          "thermal_zone2": "-256000",
+          "thermal_zone3": "-256000",
+          "thermal_zone4": "-256000",
+          "thermal_zone5": "45093",
+          "thermal_zone6": "44406",
+          "thermal_zone7": "45593",
+          "thermal_zone8": "49250",
+          "thermal_zone9": "37000"
+        },
+        "frequencies_khz": {
+          "0": "2201600",
+          "1": "2201600",
+          "2": "2201600",
+          "3": "2201600"
+        }
+      },
+      "times": [
+        29039603,
+        28482352,
+        28772497
+      ],
+      "peak_rss_kib": 228860,
+      "worker_wall_ns": 399490820
+    },
+    {
+      "model": "repvit_m0_9",
+      "engine": "litert",
+      "threads": 4,
+      "block": 1,
+      "position": 9,
+      "setup_ns": 25402621,
+      "before": {
+        "temperatures_millideg_c": {
+          "thermal_zone0": "48968",
+          "thermal_zone1": "-256000",
+          "thermal_zone10": "39000",
+          "thermal_zone2": "-256000",
+          "thermal_zone3": "-256000",
+          "thermal_zone4": "-256000",
+          "thermal_zone5": "45000",
+          "thermal_zone6": "44343",
+          "thermal_zone7": "45437",
+          "thermal_zone8": "48968",
+          "thermal_zone9": "37000"
+        },
+        "frequencies_khz": {
+          "0": "2201600",
+          "1": "2201600",
+          "2": "2201600",
+          "3": "2201600"
+        }
+      },
+      "after": {
+        "temperatures_millideg_c": {
+          "thermal_zone0": "49343",
+          "thermal_zone1": "-256000",
+          "thermal_zone10": "39000",
+          "thermal_zone2": "-256000",
+          "thermal_zone3": "-256000",
+          "thermal_zone4": "-256000",
+          "thermal_zone5": "44968",
+          "thermal_zone6": "44406",
+          "thermal_zone7": "45562",
+          "thermal_zone8": "49343",
+          "thermal_zone9": "37000"
+        },
+        "frequencies_khz": {
+          "0": "2201600",
+          "1": "2201600",
+          "2": "2201600",
+          "3": "2201600"
+        }
+      },
+      "times": [
+        18493458,
+        18516370,
+        18567859
+      ],
+      "peak_rss_kib": 228860,
+      "worker_wall_ns": 328164491
+    },
+    {
+      "model": "mobilenet_v3_small",
+      "engine": "opencv",
+      "threads": 4,
+      "block": 1,
+      "position": 10,
+      "setup_ns": 48208778,
+      "before": {
+        "temperatures_millideg_c": {
+          "thermal_zone0": "49125",
+          "thermal_zone1": "-256000",
+          "thermal_zone10": "39000",
+          "thermal_zone2": "-256000",
+          "thermal_zone3": "-256000",
+          "thermal_zone4": "-256000",
+          "thermal_zone5": "45000",
+          "thermal_zone6": "44656",
+          "thermal_zone7": "45531",
+          "thermal_zone8": "49125",
+          "thermal_zone9": "37000"
+        },
+        "frequencies_khz": {
+          "0": "2201600",
+          "1": "2201600",
+          "2": "2201600",
+          "3": "2201600"
+        }
+      },
+      "after": {
+        "temperatures_millideg_c": {
+          "thermal_zone0": "49156",
+          "thermal_zone1": "-256000",
+          "thermal_zone10": "39000",
+          "thermal_zone2": "-256000",
+          "thermal_zone3": "-256000",
+          "thermal_zone4": "-256000",
+          "thermal_zone5": "44875",
+          "thermal_zone6": "44500",
+          "thermal_zone7": "45468",
+          "thermal_zone8": "49156",
+          "thermal_zone9": "37000"
+        },
+        "frequencies_khz": {
+          "0": "2201600",
+          "1": "2201600",
+          "2": "2201600",
+          "3": "2201600"
+        }
+      },
+      "times": [
+        3606550,
+        3501942,
+        3489334
+      ],
+      "peak_rss_kib": 228860,
+      "worker_wall_ns": 301137220
+    },
+    {
+      "model": "repvit_m0_9",
+      "engine": "ncnn",
+      "threads": 4,
+      "block": 1,
+      "position": 11,
+      "setup_ns": 24947643,
+      "before": {
+        "temperatures_millideg_c": {
+          "thermal_zone0": "49156",
+          "thermal_zone1": "-256000",
+          "thermal_zone10": "38750",
+          "thermal_zone2": "-256000",
+          "thermal_zone3": "-256000",
+          "thermal_zone4": "-256000",
+          "thermal_zone5": "44968",
+          "thermal_zone6": "44343",
+          "thermal_zone7": "45437",
+          "thermal_zone8": "49156",
+          "thermal_zone9": "37000"
+        },
+        "frequencies_khz": {
+          "0": "2201600",
+          "1": "2201600",
+          "2": "2201600",
+          "3": "2201600"
+        }
+      },
+      "after": {
+        "temperatures_millideg_c": {
+          "thermal_zone0": "49250",
+          "thermal_zone1": "-256000",
+          "thermal_zone10": "38750",
+          "thermal_zone2": "-256000",
+          "thermal_zone3": "-256000",
+          "thermal_zone4": "-256000",
+          "thermal_zone5": "45093",
+          "thermal_zone6": "44406",
+          "thermal_zone7": "45593",
+          "thermal_zone8": "49250",
+          "thermal_zone9": "37000"
+        },
+        "frequencies_khz": {
+          "0": "2201600",
+          "1": "2201600",
+          "2": "2201600",
+          "3": "2201600"
+        }
+      },
+      "times": [
+        24753721,
+        24710457,
+        24713976
+      ],
+      "peak_rss_kib": 228860,
+      "worker_wall_ns": 361650873
+    },
+    {
+      "model": "resnet18",
+      "engine": "onnxruntime",
+      "threads": 4,
+      "block": 1,
+      "position": 12,
+      "setup_ns": 92632508,
+      "before": {
+        "temperatures_millideg_c": {
+          "thermal_zone0": "49218",
+          "thermal_zone1": "-256000",
+          "thermal_zone10": "38750",
+          "thermal_zone2": "-256000",
+          "thermal_zone3": "-256000",
+          "thermal_zone4": "-256000",
+          "thermal_zone5": "44937",
+          "thermal_zone6": "44531",
+          "thermal_zone7": "45531",
+          "thermal_zone8": "49125",
+          "thermal_zone9": "37000"
+        },
+        "frequencies_khz": {
+          "0": "2201600",
+          "1": "2201600",
+          "2": "2201600",
+          "3": "2201600"
+        }
+      },
+      "after": {
+        "temperatures_millideg_c": {
+          "thermal_zone0": "49312",
+          "thermal_zone1": "-256000",
+          "thermal_zone10": "39000",
+          "thermal_zone2": "-256000",
+          "thermal_zone3": "-256000",
+          "thermal_zone4": "-256000",
+          "thermal_zone5": "44968",
+          "thermal_zone6": "44562",
+          "thermal_zone7": "45593",
+          "thermal_zone8": "49312",
+          "thermal_zone9": "37000"
+        },
+        "frequencies_khz": {
+          "0": "2201600",
+          "1": "2201600",
+          "2": "2201600",
+          "3": "2201600"
+        }
+      },
+      "times": [
+        38241229,
+        38050379,
+        38039275
+      ],
+      "peak_rss_kib": 228860,
+      "worker_wall_ns": 513879718
+    },
+    {
+      "model": "resnet18",
+      "engine": "opencv",
+      "threads": 4,
+      "block": 1,
+      "position": 13,
+      "setup_ns": 86878905,
+      "before": {
+        "temperatures_millideg_c": {
+          "thermal_zone0": "49500",
+          "thermal_zone1": "-256000",
+          "thermal_zone10": "39000",
+          "thermal_zone2": "-256000",
+          "thermal_zone3": "-256000",
+          "thermal_zone4": "-256000",
+          "thermal_zone5": "45125",
+          "thermal_zone6": "44468",
+          "thermal_zone7": "45625",
+          "thermal_zone8": "49500",
+          "thermal_zone9": "37000"
+        },
+        "frequencies_khz": {
+          "0": "2201600",
+          "1": "2201600",
+          "2": "2201600",
+          "3": "2201600"
+        }
+      },
+      "after": {
+        "temperatures_millideg_c": {
+          "thermal_zone0": "49625",
+          "thermal_zone1": "-256000",
+          "thermal_zone10": "38750",
+          "thermal_zone2": "-256000",
+          "thermal_zone3": "-256000",
+          "thermal_zone4": "-256000",
+          "thermal_zone5": "45125",
+          "thermal_zone6": "44500",
+          "thermal_zone7": "45718",
+          "thermal_zone8": "49625",
+          "thermal_zone9": "37000"
+        },
+        "frequencies_khz": {
+          "0": "2201600",
+          "1": "2201600",
+          "2": "2201600",
+          "3": "2201600"
+        }
+      },
+      "times": [
+        51772448,
+        51716608,
+        51619839
+      ],
+      "peak_rss_kib": 228860,
+      "worker_wall_ns": 560749959
+    },
+    {
+      "model": "resnet18",
+      "engine": "openvino",
+      "threads": 4,
+      "block": 1,
+      "position": 14,
+      "setup_ns": 314169844,
+      "before": {
+        "temperatures_millideg_c": {
+          "thermal_zone0": "49343",
+          "thermal_zone1": "-256000",
+          "thermal_zone10": "39000",
+          "thermal_zone2": "-256000",
+          "thermal_zone3": "-256000",
+          "thermal_zone4": "-256000",
+          "thermal_zone5": "45031",
+          "thermal_zone6": "44468",
+          "thermal_zone7": "45500",
+          "thermal_zone8": "49062",
+          "thermal_zone9": "37000"
+        },
+        "frequencies_khz": {
+          "0": "2201600",
+          "1": "2201600",
+          "2": "2201600",
+          "3": "2201600"
+        }
+      },
+      "after": {
+        "temperatures_millideg_c": {
+          "thermal_zone0": "49125",
+          "thermal_zone1": "-256000",
+          "thermal_zone10": "39000",
+          "thermal_zone2": "-256000",
+          "thermal_zone3": "-256000",
+          "thermal_zone4": "-256000",
+          "thermal_zone5": "45000",
+          "thermal_zone6": "44531",
+          "thermal_zone7": "45500",
+          "thermal_zone8": "49125",
+          "thermal_zone9": "37000"
+        },
+        "frequencies_khz": {
+          "0": "2201600",
+          "1": "2201600",
+          "2": "2201600",
+          "3": "2201600"
+        }
+      },
+      "times": [
+        26050593,
+        25772095,
+        25816096
+      ],
+      "peak_rss_kib": 424876,
+      "worker_wall_ns": 835479624
+    },
+    {
+      "model": "mobilenet_v3_small",
+      "engine": "pytorch",
+      "threads": 4,
+      "block": 1,
+      "position": 15,
+      "setup_ns": 1726806087,
+      "before": {
+        "temperatures_millideg_c": {
+          "thermal_zone0": "48718",
+          "thermal_zone1": "-256000",
+          "thermal_zone10": "38750",
+          "thermal_zone2": "-256000",
+          "thermal_zone3": "-256000",
+          "thermal_zone4": "-256000",
+          "thermal_zone5": "45156",
+          "thermal_zone6": "44437",
+          "thermal_zone7": "45312",
+          "thermal_zone8": "49031",
+          "thermal_zone9": "37000"
+        },
+        "frequencies_khz": {
+          "0": "2201600",
+          "1": "2201600",
+          "2": "2201600",
+          "3": "2201600"
+        }
+      },
+      "after": {
+        "temperatures_millideg_c": {
+          "thermal_zone0": "48812",
+          "thermal_zone1": "-256000",
+          "thermal_zone10": "38750",
+          "thermal_zone2": "-256000",
+          "thermal_zone3": "-256000",
+          "thermal_zone4": "-256000",
+          "thermal_zone5": "45031",
+          "thermal_zone6": "44437",
+          "thermal_zone7": "45468",
+          "thermal_zone8": "48812",
+          "thermal_zone9": "37000"
+        },
+        "frequencies_khz": {
+          "0": "2201600",
+          "1": "2201600",
+          "2": "2201600",
+          "3": "2201600"
+        }
+      },
+      "times": [
+        18832148,
+        14526810,
+        14363705
+      ],
+      "peak_rss_kib": 310492,
+      "worker_wall_ns": 2934126374
+    },
+    {
+      "model": "mobilenet_v3_small",
+      "engine": "onnxruntime",
+      "threads": 4,
+      "block": 1,
+      "position": 16,
+      "setup_ns": 72256126,
+      "before": {
+        "temperatures_millideg_c": {
+          "thermal_zone0": "48968",
+          "thermal_zone1": "-256000",
+          "thermal_zone10": "39000",
+          "thermal_zone2": "-256000",
+          "thermal_zone3": "-256000",
+          "thermal_zone4": "-256000",
+          "thermal_zone5": "45000",
+          "thermal_zone6": "44656",
+          "thermal_zone7": "45156",
+          "thermal_zone8": "48968",
+          "thermal_zone9": "37000"
+        },
+        "frequencies_khz": {
+          "0": "2201600",
+          "1": "2201600",
+          "2": "2201600",
+          "3": "2201600"
+        }
+      },
+      "after": {
+        "temperatures_millideg_c": {
+          "thermal_zone0": "48718",
+          "thermal_zone1": "-256000",
+          "thermal_zone10": "39000",
+          "thermal_zone2": "-256000",
+          "thermal_zone3": "-256000",
+          "thermal_zone4": "-256000",
+          "thermal_zone5": "45093",
+          "thermal_zone6": "44437",
+          "thermal_zone7": "45312",
+          "thermal_zone8": "48718",
+          "thermal_zone9": "37000"
+        },
+        "frequencies_khz": {
+          "0": "2201600",
+          "1": "2201600",
+          "2": "2201600",
+          "3": "2201600"
+        }
+      },
+      "times": [
+        5454242,
+        5355649,
+        5346689
+      ],
+      "peak_rss_kib": 228860,
+      "worker_wall_ns": 327424933
+    },
+    {
+      "model": "repvit_m0_9",
+      "engine": "executorch",
+      "threads": 4,
+      "block": 1,
+      "position": 17,
+      "setup_ns": 1617957637,
+      "before": {
+        "temperatures_millideg_c": {
+          "thermal_zone0": "49000",
+          "thermal_zone1": "-256000",
+          "thermal_zone10": "39000",
+          "thermal_zone2": "-256000",
+          "thermal_zone3": "-256000",
+          "thermal_zone4": "-256000",
+          "thermal_zone5": "45000",
+          "thermal_zone6": "44406",
+          "thermal_zone7": "45406",
+          "thermal_zone8": "49000",
+          "thermal_zone9": "37000"
+        },
+        "frequencies_khz": {
+          "0": "2201600",
+          "1": "2201600",
+          "2": "2201600",
+          "3": "2201600"
+        }
+      },
+      "after": {
+        "temperatures_millideg_c": {
+          "thermal_zone0": "49406",
+          "thermal_zone1": "-256000",
+          "thermal_zone10": "38750",
+          "thermal_zone2": "-256000",
+          "thermal_zone3": "-256000",
+          "thermal_zone4": "-256000",
+          "thermal_zone5": "45187",
+          "thermal_zone6": "44375",
+          "thermal_zone7": "45468",
+          "thermal_zone8": "49406",
+          "thermal_zone9": "37000"
+        },
+        "frequencies_khz": {
+          "0": "2201600",
+          "1": "2201600",
+          "2": "2201600",
+          "3": "2201600"
+        }
+      },
+      "times": [
+        18850708,
+        18779828,
+        18809716
+      ],
+      "peak_rss_kib": 290064,
+      "worker_wall_ns": 2607097312
+    },
+    {
+      "model": "repvit_m0_9",
+      "engine": "pytorch",
+      "threads": 4,
+      "block": 1,
+      "position": 18,
+      "setup_ns": 2080610091,
+      "before": {
+        "temperatures_millideg_c": {
+          "thermal_zone0": "48937",
+          "thermal_zone1": "-256000",
+          "thermal_zone10": "38750",
+          "thermal_zone2": "-256000",
+          "thermal_zone3": "-256000",
+          "thermal_zone4": "-256000",
+          "thermal_zone5": "45031",
+          "thermal_zone6": "44406",
+          "thermal_zone7": "45437",
+          "thermal_zone8": "48937",
+          "thermal_zone9": "37000"
+        },
+        "frequencies_khz": {
+          "0": "2201600",
+          "1": "2201600",
+          "2": "2201600",
+          "3": "2201600"
+        }
+      },
+      "after": {
+        "temperatures_millideg_c": {
+          "thermal_zone0": "49187",
+          "thermal_zone1": "-256000",
+          "thermal_zone10": "38750",
+          "thermal_zone2": "-256000",
+          "thermal_zone3": "-256000",
+          "thermal_zone4": "-256000",
+          "thermal_zone5": "45125",
+          "thermal_zone6": "44406",
+          "thermal_zone7": "45500",
+          "thermal_zone8": "49500",
+          "thermal_zone9": "37000"
+        },
+        "frequencies_khz": {
+          "0": "2201600",
+          "1": "2201600",
+          "2": "2201600",
+          "3": "2201600"
+        }
+      },
+      "times": [
+        64636079,
+        63545032,
+        63629289
+      ],
+      "peak_rss_kib": 354424,
+      "worker_wall_ns": 3855641846
+    },
+    {
+      "model": "mobilenet_v3_small",
+      "engine": "openvino",
+      "threads": 4,
+      "block": 1,
+      "position": 19,
+      "setup_ns": 404250975,
+      "before": {
+        "temperatures_millideg_c": {
+          "thermal_zone0": "48781",
+          "thermal_zone1": "-256000",
+          "thermal_zone10": "38750",
+          "thermal_zone2": "-256000",
+          "thermal_zone3": "-256000",
+          "thermal_zone4": "-256000",
+          "thermal_zone5": "44875",
+          "thermal_zone6": "44375",
+          "thermal_zone7": "45406",
+          "thermal_zone8": "48781",
+          "thermal_zone9": "37000"
+        },
+        "frequencies_khz": {
+          "0": "2201600",
+          "1": "2201600",
+          "2": "2201600",
+          "3": "2201600"
+        }
+      },
+      "after": {
+        "temperatures_millideg_c": {
+          "thermal_zone0": "49000",
+          "thermal_zone1": "-256000",
+          "thermal_zone10": "38750",
+          "thermal_zone2": "-256000",
+          "thermal_zone3": "-256000",
+          "thermal_zone4": "-256000",
+          "thermal_zone5": "45156",
+          "thermal_zone6": "44406",
+          "thermal_zone7": "45406",
+          "thermal_zone8": "49000",
+          "thermal_zone9": "37000"
+        },
+        "frequencies_khz": {
+          "0": "2201600",
+          "1": "2201600",
+          "2": "2201600",
+          "3": "2201600"
+        }
+      },
+      "times": [
+        4817629,
+        4552765,
+        4498843
+      ],
+      "peak_rss_kib": 228860,
+      "worker_wall_ns": 699446012
+    },
+    {
+      "model": "resnet18",
+      "engine": "ncnn",
+      "threads": 4,
+      "block": 1,
+      "position": 20,
+      "setup_ns": 85028973,
+      "before": {
+        "temperatures_millideg_c": {
+          "thermal_zone0": "49250",
+          "thermal_zone1": "-256000",
+          "thermal_zone10": "38750",
+          "thermal_zone2": "-256000",
+          "thermal_zone3": "-256000",
+          "thermal_zone4": "-256000",
+          "thermal_zone5": "45062",
+          "thermal_zone6": "44406",
+          "thermal_zone7": "45468",
+          "thermal_zone8": "49343",
+          "thermal_zone9": "37000"
+        },
+        "frequencies_khz": {
+          "0": "2201600",
+          "1": "2201600",
+          "2": "2201600",
+          "3": "2201600"
+        }
+      },
+      "after": {
+        "temperatures_millideg_c": {
+          "thermal_zone0": "49625",
+          "thermal_zone1": "-256000",
+          "thermal_zone10": "38750",
+          "thermal_zone2": "-256000",
+          "thermal_zone3": "-256000",
+          "thermal_zone4": "-256000",
+          "thermal_zone5": "44968",
+          "thermal_zone6": "44625",
+          "thermal_zone7": "45531",
+          "thermal_zone8": "49625",
+          "thermal_zone9": "37000"
+        },
+        "frequencies_khz": {
+          "0": "2201600",
+          "1": "2201600",
+          "2": "2201600",
+          "3": "2201600"
+        }
+      },
+      "times": [
+        25427388,
+        25985600,
+        25423069
+      ],
+      "peak_rss_kib": 228860,
+      "worker_wall_ns": 423766199
+    },
+    {
+      "model": "mobilenet_v3_small",
+      "engine": "mnn",
+      "threads": 4,
+      "block": 1,
+      "position": 21,
+      "setup_ns": 24858490,
+      "before": {
+        "temperatures_millideg_c": {
+          "thermal_zone0": "48812",
+          "thermal_zone1": "-256000",
+          "thermal_zone10": "39000",
+          "thermal_zone2": "-256000",
+          "thermal_zone3": "-256000",
+          "thermal_zone4": "-256000",
+          "thermal_zone5": "45125",
+          "thermal_zone6": "44437",
+          "thermal_zone7": "45281",
+          "thermal_zone8": "48812",
+          "thermal_zone9": "37000"
+        },
+        "frequencies_khz": {
+          "0": "2201600",
+          "1": "2201600",
+          "2": "2201600",
+          "3": "2201600"
+        }
+      },
+      "after": {
+        "temperatures_millideg_c": {
+          "thermal_zone0": "48781",
+          "thermal_zone1": "-256000",
+          "thermal_zone10": "39000",
+          "thermal_zone2": "-256000",
+          "thermal_zone3": "-256000",
+          "thermal_zone4": "-256000",
+          "thermal_zone5": "45093",
+          "thermal_zone6": "44375",
+          "thermal_zone7": "45312",
+          "thermal_zone8": "48781",
+          "thermal_zone9": "37000"
+        },
+        "frequencies_khz": {
+          "0": "2201600",
+          "1": "2201600",
+          "2": "2201600",
+          "3": "2201600"
+        }
+      },
+      "times": [
+        3272212,
+        3009747,
+        2974482
+      ],
+      "peak_rss_kib": 228860,
+      "worker_wall_ns": 249083233
+    }
+  ],
+  "incomplete": []
+}

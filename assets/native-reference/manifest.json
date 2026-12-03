@@ -1,0 +1,17 @@
+{
+  "inputs_sha256": "05a9c4e1e5ef12863ace23a98d3f4b3f7e472c22ec7fe0eb35133860aeaba8f6",
+  "models": {
+    "mobilenet_v2": {
+      "model_sha256": "f21e47744b2615c800dcf0346e0ea4412ea71def914e4b89bbbadfead982428c",
+      "scores_sha256": "f61d6a2810c3bcb99e1805635df62ea24896f41ee1469451659821fa2209bedb"
+    },
+    "shufflenet_v2_x1_0": {
+      "model_sha256": "5ca3a406383e68996854ab342e020bd8a18df800b759db2a99bd3a3fc21237d0",
+      "scores_sha256": "46f751a11e56aabce0e0231143d88378feacf6c747891c9ab51165702033961f"
+    },
+    "resnet18": {
+      "model_sha256": "789b6f9066544307771973884ce47054fbbec90e8f621a1246b4327410015449",
+      "scores_sha256": "ca1bb931e0b13b93080c3d408b2ed81b33a5b7b60f88becef1e8c0d333ae5d14"
+    }
+  }
+}

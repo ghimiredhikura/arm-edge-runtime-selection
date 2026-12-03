@@ -1,0 +1,17 @@
+{
+  "model": "convnext_tiny",
+  "origin": "https://download.pytorch.org/models/convnext_tiny-983f1562.pth",
+  "checkpoint_sha256": "983f1562536e84ff750a1576fb08e54de751dbf2e17c0d8a4a13704341fdcd3d",
+  "torch": "2.15.0+cpu",
+  "onnx": "1.23.2",
+  "onnxruntime": "1.32.0",
+  "onnx_parity": {
+    "samples": 300,
+    "top1_agreement": 1.0,
+    "max_abs_error": 9.5367431640625e-06
+  },
+  "artifacts": {
+    "models\\convnext_tiny.onnx": "7c357659f3040f701b5f69c3f4f4d0520a5b08edb9aa6e0de14b733e8a8efc93",
+    "converted\\pytorch\\convnext_tiny.pt": "f7e9d77036a037732c91eb5ccc665acc2330383fbe3205f4c1fea2aac2c810a2"
+  }
+}

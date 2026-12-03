@@ -1,0 +1,47 @@
+{
+  "board": "pi3",
+  "inputs": "assets/inputs.npz",
+  "models": [
+    "repvit_m0_9"
+  ],
+  "seeds": {
+    "A": 14537,
+    "screen": 36097,
+    "B": 90659
+  },
+  "cases": {
+    "repvit_m0_9": {
+      "onnxruntime": "assets/public-classification/models/repvit_m0_9.onnx",
+      "opencv": "assets/public-classification/overrides/opencv/repvit_m0_9.onnx",
+      "openvino": "assets/public-classification/models/repvit_m0_9.onnx",
+      "mnn": "assets/public-classification/models/repvit_m0_9.onnx",
+      "ncnn": "assets/public-classification/models/repvit_m0_9.onnx",
+      "litert": "assets/public-classification/models/repvit_m0_9.onnx",
+      "pytorch": "assets/public-classification/models/repvit_m0_9.onnx",
+      "executorch": "assets/public-classification/models/repvit_m0_9.onnx"
+    }
+  },
+  "versions": {
+    "numpy": "2.5.5",
+    "onnx": "1.23.2",
+    "onnxruntime": "1.32.0",
+    "opencv-python-headless": "5.1.0.95",
+    "openvino": "2026.4.1",
+    "MNN": "3.6.2",
+    "ncnn": "1.0.20261020",
+    "ai-edge-litert": "2.4.1",
+    "torch": "2.15.0+cpu",
+    "executorch": "1.6.0+cpu"
+  },
+  "files": {
+    "assets/inputs.npz": "05a9c4e1e5ef12863ace23a98d3f4b3f7e472c22ec7fe0eb35133860aeaba8f6",
+    "assets/public-classification/models/repvit_m0_9.onnx": "dac4aba81e5f782718a162dee2cc02512924bba9e486d8e5f262a3f20b1c4e8c",
+    "assets/public-classification/overrides/opencv/repvit_m0_9.onnx": "3e88fe1dcacb8cce35090090186b0efa503e0937a823ccc3d4975f975c7bb1ee",
+    "assets/public-classification/converted/mnn/repvit_m0_9.mnn": "ec7703c9f3a874fc38e8c3c452c62a938583ff8b07dbf66fb3b5fe910b0a027c",
+    "assets/public-classification/converted/ncnn/repvit_m0_9.bin": "5aa0369dd822c1f17c9b3e72e586390ac604a690fec06f79360fbe71f834b97f",
+    "assets/public-classification/converted/ncnn/repvit_m0_9.param": "818dd4d6da8b4e22693a29c3de69f543fd33fd769230e9c652b27f318e3dd162",
+    "assets/public-classification/converted/litert/repvit_m0_9.tflite": "716e365617d4424a5c6240ea94a9986cfa4a574890e32ab1547ca18fe5ef042a",
+    "assets/public-classification/converted/pytorch/repvit_m0_9.pt": "2340e3ca37b33b747b0f4d1522d0601e0a0c2d16fbac3c6698795353cd85480a",
+    "assets/public-classification/converted/executorch/repvit_m0_9.pte": "ae444a9bc0f1f5aec817c5d9d848771d345825006221371d95626f9e4d0c69d2"
+  }
+}

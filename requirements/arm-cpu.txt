@@ -1,0 +1,8 @@
+numpy==2.5.5
+onnx==1.23.2
+onnxruntime==1.32.0
+opencv-python-headless==5.1.0.95
+openvino==2026.4.1
+MNN==3.6.2
+ncnn==1.0.20261020
+ai-edge-litert==2.4.1

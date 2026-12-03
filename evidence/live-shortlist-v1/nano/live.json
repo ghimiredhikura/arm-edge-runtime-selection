@@ -1,0 +1,515 @@
+{
+  "manifest_sha256": "8e2a24ff0381d4fc7be9b207ee25c458a4e4a8e95fb5b6c0ca2a93f7df0c2065",
+  "rows": [
+    {
+      "model": "mobilenet_v3_small",
+      "engine": "source_two",
+      "threads": 4,
+      "repetition": 1,
+      "probes": [
+        {
+          "engine": "mnn",
+          "short": false,
+          "status": "completed",
+          "end_ns": 1498818645,
+          "worker_wall_ns": 1498128787,
+          "times": [
+            10361876,
+            10284114,
+            10022389,
+            9773374,
+            9951554,
+            9781239,
+            10020775,
+            10034265,
+            9900095,
+            9969992,
+            9775978,
+            10081662
+          ]
+        },
+        {
+          "engine": "ncnn",
+          "short": false,
+          "status": "completed",
+          "end_ns": 2498636297,
+          "worker_wall_ns": 999314570,
+          "times": [
+            10836937,
+            10850584,
+            10717924,
+            10683392,
+            10689330,
+            10649069,
+            11021524,
+            10737821,
+            10607974,
+            10713653,
+            10696517,
+            10510889
+          ]
+        }
+      ],
+      "selected": "mnn",
+      "elapsed_ns": 2498733591,
+      "swap_pages": null
+    },
+    {
+      "model": "repvit_m0_9",
+      "engine": "generic_two",
+      "threads": 4,
+      "repetition": 1,
+      "probes": [
+        {
+          "engine": "mnn",
+          "short": false,
+          "status": "completed",
+          "end_ns": 2731246983,
+          "worker_wall_ns": 2730823172,
+          "times": [
+            103608339,
+            101275427,
+            108627607,
+            105187381,
+            103838135,
+            103285207,
+            101819761,
+            100735676,
+            101059172,
+            100329158,
+            102029817,
+            100514526
+          ]
+        },
+        {
+          "engine": "litert",
+          "short": false,
+          "status": "completed",
+          "end_ns": 5219223341,
+          "worker_wall_ns": 2487491243,
+          "times": [
+            68808627,
+            72982982,
+            73735653,
+            69338169,
+            69157280,
+            69835210,
+            69224208,
+            69171967,
+            69260095,
+            69223479,
+            70688821,
+            69810053
+          ]
+        }
+      ],
+      "selected": "litert",
+      "elapsed_ns": 5219287769,
+      "swap_pages": null
+    },
+    {
+      "model": "repvit_m0_9",
+      "engine": "source_two",
+      "threads": 4,
+      "repetition": 1,
+      "probes": [
+        {
+          "engine": "openvino",
+          "short": false,
+          "status": "completed",
+          "end_ns": 7108420794,
+          "worker_wall_ns": 7107972816,
+          "times": [
+            98225679,
+            97792337,
+            99063456,
+            98666052,
+            97932860,
+            100539528,
+            97316494,
+            103110413,
+            97973903,
+            97593218,
+            97632125,
+            101337877
+          ]
+        },
+        {
+          "engine": "ncnn",
+          "short": false,
+          "status": "completed",
+          "end_ns": 10433572293,
+          "worker_wall_ns": 3320808495,
+          "times": [
+            96938205,
+            99289347,
+            95784067,
+            97468424,
+            95976415,
+            95463488,
+            107704933,
+            96612365,
+            98110520,
+            96184284,
+            98505477,
+            99257471
+          ]
+        }
+      ],
+      "selected": "ncnn",
+      "elapsed_ns": 10433637190,
+      "swap_pages": null
+    },
+    {
+      "model": "mobilenet_v3_small",
+      "engine": "screen",
+      "threads": 4,
+      "repetition": 1,
+      "probes": [
+        {
+          "engine": "mnn",
+          "short": true,
+          "status": "completed",
+          "end_ns": 1033925128,
+          "worker_wall_ns": 1033388034,
+          "times": [
+            10527348,
+            9882647,
+            9974003
+          ]
+        },
+        {
+          "engine": "executorch",
+          "short": true,
+          "status": "timeout",
+          "end_ns": 3033678598
+        }
+      ],
+      "selected": "mnn",
+      "elapsed_ns": 3034283558,
+      "swap_pages": null
+    },
+    {
+      "model": "repvit_m0_9",
+      "engine": "screen",
+      "threads": 4,
+      "repetition": 1,
+      "probes": [
+        {
+          "engine": "mnn",
+          "short": true,
+          "status": "completed",
+          "end_ns": 1397964561,
+          "worker_wall_ns": 1397538562,
+          "times": [
+            101642415,
+            101267773,
+            100784325
+          ]
+        },
+        {
+          "engine": "executorch",
+          "short": true,
+          "status": "timeout",
+          "end_ns": 12048476186
+        }
+      ],
+      "selected": "mnn",
+      "elapsed_ns": 12048640408,
+      "swap_pages": null
+    },
+    {
+      "model": "mobilenet_v3_small",
+      "engine": "generic_two",
+      "threads": 4,
+      "repetition": 1,
+      "probes": [
+        {
+          "engine": "litert",
+          "short": false,
+          "status": "completed",
+          "end_ns": 2235335234,
+          "worker_wall_ns": 2232121889,
+          "times": [
+            8782626,
+            9031120,
+            8687780,
+            8831063,
+            8656112,
+            8856481,
+            8630435,
+            8830647,
+            8762208,
+            8683353,
+            8715384,
+            8769656
+          ]
+        },
+        {
+          "engine": "mnn",
+          "short": false,
+          "status": "timeout",
+          "end_ns": 3014187314
+        }
+      ],
+      "selected": "litert",
+      "elapsed_ns": 3014278983,
+      "swap_pages": null
+    },
+    {
+      "model": "repvit_m0_9",
+      "engine": "generic_two",
+      "threads": 4,
+      "repetition": 2,
+      "probes": [
+        {
+          "engine": "mnn",
+          "short": false,
+          "status": "completed",
+          "end_ns": 3192939920,
+          "worker_wall_ns": 3188404046,
+          "times": [
+            101087150,
+            102500668,
+            112787022,
+            120818331,
+            103118597,
+            100740059,
+            101366061,
+            100759539,
+            102368634,
+            101443876,
+            101195745,
+            100835269
+          ]
+        },
+        {
+          "engine": "litert",
+          "short": false,
+          "status": "completed",
+          "end_ns": 5832285832,
+          "worker_wall_ns": 2638876892,
+          "times": [
+            71932966,
+            71372746,
+            71699212,
+            75677417,
+            74753909,
+            74197127,
+            75846795,
+            71458686,
+            71537177,
+            71446966,
+            73209555,
+            71600303
+          ]
+        }
+      ],
+      "selected": "litert",
+      "elapsed_ns": 5832343749,
+      "swap_pages": null
+    },
+    {
+      "model": "mobilenet_v3_small",
+      "engine": "screen",
+      "threads": 4,
+      "repetition": 2,
+      "probes": [
+        {
+          "engine": "mnn",
+          "short": true,
+          "status": "completed",
+          "end_ns": 794959318,
+          "worker_wall_ns": 794538216,
+          "times": [
+            10683029,
+            9891607,
+            10121976
+          ]
+        },
+        {
+          "engine": "executorch",
+          "short": true,
+          "status": "timeout",
+          "end_ns": 3019467258
+        }
+      ],
+      "selected": "mnn",
+      "elapsed_ns": 3019567625,
+      "swap_pages": null
+    },
+    {
+      "model": "repvit_m0_9",
+      "engine": "source_two",
+      "threads": 4,
+      "repetition": 2,
+      "probes": [
+        {
+          "engine": "openvino",
+          "short": false,
+          "status": "completed",
+          "end_ns": 6567495920,
+          "worker_wall_ns": 6567075183,
+          "times": [
+            97355929,
+            97606351,
+            97043475,
+            98297042,
+            97907920,
+            97137799,
+            101829562,
+            96910973,
+            98465536,
+            98227926,
+            96992329,
+            97673905
+          ]
+        },
+        {
+          "engine": "ncnn",
+          "short": false,
+          "status": "completed",
+          "end_ns": 9525322686,
+          "worker_wall_ns": 2957317380,
+          "times": [
+            95636259,
+            95889130,
+            99303261,
+            95718396,
+            105349425,
+            98279647,
+            97444525,
+            95792356,
+            95722251,
+            96039549,
+            95686052,
+            96285751
+          ]
+        }
+      ],
+      "selected": "ncnn",
+      "elapsed_ns": 9525371124,
+      "swap_pages": null
+    },
+    {
+      "model": "mobilenet_v3_small",
+      "engine": "source_two",
+      "threads": 4,
+      "repetition": 2,
+      "probes": [
+        {
+          "engine": "mnn",
+          "short": false,
+          "status": "completed",
+          "end_ns": 1066134089,
+          "worker_wall_ns": 1065562411,
+          "times": [
+            10993973,
+            10077496,
+            9884211,
+            10230936,
+            9854315,
+            9948222,
+            10093851,
+            9811188,
+            10566256,
+            9801918,
+            11324032,
+            10109788
+          ]
+        },
+        {
+          "engine": "ncnn",
+          "short": false,
+          "status": "completed",
+          "end_ns": 1975050777,
+          "worker_wall_ns": 908331259,
+          "times": [
+            10946785,
+            10599798,
+            10571151,
+            10692404,
+            10498702,
+            10883971,
+            10751833,
+            10532036,
+            10636465,
+            10688549,
+            10417190,
+            10657560
+          ]
+        }
+      ],
+      "selected": "mnn",
+      "elapsed_ns": 1975109424,
+      "swap_pages": null
+    },
+    {
+      "model": "repvit_m0_9",
+      "engine": "screen",
+      "threads": 4,
+      "repetition": 2,
+      "probes": [
+        {
+          "engine": "mnn",
+          "short": true,
+          "status": "completed",
+          "end_ns": 1408119402,
+          "worker_wall_ns": 1407692675,
+          "times": [
+            101933575,
+            100895428,
+            100809073
+          ]
+        },
+        {
+          "engine": "executorch",
+          "short": true,
+          "status": "timeout",
+          "end_ns": 12044490437
+        }
+      ],
+      "selected": "mnn",
+      "elapsed_ns": 12044715181,
+      "swap_pages": null
+    },
+    {
+      "model": "mobilenet_v3_small",
+      "engine": "generic_two",
+      "threads": 4,
+      "repetition": 2,
+      "probes": [
+        {
+          "engine": "litert",
+          "short": false,
+          "status": "completed",
+          "end_ns": 2873702657,
+          "worker_wall_ns": 2861944762,
+          "times": [
+            9791813,
+            9000234,
+            10381408,
+            9005026,
+            8718823,
+            8935598,
+            8756583,
+            9021380,
+            8798095,
+            9041694,
+            8789970,
+            9178779
+          ]
+        },
+        {
+          "engine": "mnn",
+          "short": false,
+          "status": "timeout",
+          "end_ns": 3005839136
+        }
+      ],
+      "selected": "litert",
+      "elapsed_ns": 3006018827,
+      "swap_pages": null
+    }
+  ]
+}

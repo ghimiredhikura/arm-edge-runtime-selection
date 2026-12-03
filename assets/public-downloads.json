@@ -1,0 +1,59 @@
+{
+  "models": {
+    "mobilenet_v3_small": {
+      "url": "https://download.pytorch.org/models/mobilenet_v3_small-047dcff4.pth",
+      "path": ".env/public-checkpoints/checkpoints/mobilenet_v3_small-047dcff4.pth",
+      "sha256": "047dcff4addef86ea5bc2eff13c9614dc11f47ab1160d0a71a25e7db994f4e1f",
+      "license": "TorchVision weight terms",
+      "terms": "https://docs.pytorch.org/vision/stable/models.html"
+    },
+    "convnext_tiny": {
+      "url": "https://download.pytorch.org/models/convnext_tiny-983f1562.pth",
+      "path": ".env/public-checkpoints/checkpoints/convnext_tiny-983f1562.pth",
+      "sha256": "983f1562536e84ff750a1576fb08e54de751dbf2e17c0d8a4a13704341fdcd3d",
+      "license": "TorchVision weight terms",
+      "terms": "https://docs.pytorch.org/vision/stable/models.html"
+    },
+    "repvit_m0_9": {
+      "url": "https://huggingface.co/timm/repvit_m0_9.dist_300e_in1k/resolve/4985922f3d3ed4f3ad803a5f3c20701012da6904/model.safetensors",
+      "path": ".env/public-checkpoints/hf/models--timm--repvit_m0_9.dist_300e_in1k/snapshots/4985922f3d3ed4f3ad803a5f3c20701012da6904/model.safetensors",
+      "sha256": "89440fd4da9cadffbf80c36b7aef1c3e4aefa133348e3d93f348112f8eff75f9",
+      "license": "Apache-2.0",
+      "terms": "https://huggingface.co/timm/repvit_m0_9.dist_300e_in1k/tree/4985922f3d3ed4f3ad803a5f3c20701012da6904"
+    },
+    "yunet": {
+      "url": "https://media.githubusercontent.com/media/opencv/opencv_zoo/48b10fa505aeb51fbd127fc60a5c660040e823b7/models/face_detection_yunet/face_detection_yunet_2026may.onnx",
+      "path": "assets/applications/models/yunet.onnx",
+      "sha256": "ebafce4e3c118d6554634be5c27ab333b4c047a9a8c3faf1d7cf93101c22f0f0",
+      "license": "MIT",
+      "terms": "https://github.com/opencv/opencv_zoo/blob/48b10fa505aeb51fbd127fc60a5c660040e823b7/models/face_detection_yunet/LICENSE"
+    },
+    "yolox": {
+      "url": "https://media.githubusercontent.com/media/opencv/opencv_zoo/48b10fa505aeb51fbd127fc60a5c660040e823b7/models/object_detection_yolox/object_detection_yolox_2022nov.onnx",
+      "path": "assets/applications/models/yolox.onnx",
+      "sha256": "c5c2d13e59ae883e6af3b45daea64af4833a4951c92d116ec270d9ddbe998063",
+      "license": "Apache-2.0",
+      "terms": "https://github.com/opencv/opencv_zoo/blob/48b10fa505aeb51fbd127fc60a5c660040e823b7/models/object_detection_yolox/LICENSE"
+    }
+  },
+  "detector-data": {
+    "coco-annotations": {
+      "url": "https://images.cocodataset.org/annotations/annotations_trainval2017.zip",
+      "path": "assets/applications/datasets/coco-annotations.zip",
+      "sha256": "113a836d90195ee1f884e704da6304dfaaecff1f023f49b6ca93c4aaae470268",
+      "terms": "https://cocodataset.org/dataset/termsofuse.htm"
+    },
+    "wider-annotations": {
+      "url": "https://huggingface.co/datasets/CUHK-CSE/wider_face/resolve/main/data/wider_face_split.zip",
+      "path": "assets/applications/datasets/wider-face-annotations.zip",
+      "sha256": "c7561e4f5e7a118c249e0a5c5c902b0de90bbf120d7da9fa28d99041f68a8a5c",
+      "terms": "https://mmlab.ie.cuhk.edu.hk/projects/WIDERFace/index.html"
+    },
+    "wider-validation": {
+      "url": "https://huggingface.co/datasets/CUHK-CSE/wider_face/resolve/main/data/WIDER_val.zip",
+      "path": "assets/applications/datasets/wider-face-val.zip",
+      "sha256": "f9efbd09f28c5d2d884be8c0eaef3967158c866a593fc36ab0413e4b2a58a17a",
+      "terms": "https://mmlab.ie.cuhk.edu.hk/projects/WIDERFace/index.html"
+    }
+  }
+}

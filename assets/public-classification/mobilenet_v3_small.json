@@ -1,0 +1,18 @@
+{
+  "model": "mobilenet_v3_small",
+  "origin": "https://download.pytorch.org/models/mobilenet_v3_small-047dcff4.pth",
+  "checkpoint_sha256": "047dcff4addef86ea5bc2eff13c9614dc11f47ab1160d0a71a25e7db994f4e1f",
+  "torch": "2.15.0+cpu",
+  "onnx": "1.23.2",
+  "onnxruntime": "1.32.0",
+  "onnx_parity": {
+    "samples": 300,
+    "top1_agreement": 1.0,
+    "max_abs_error": 0.00012254714965820312
+  },
+  "artifacts": {
+    "models\\mobilenet_v3_small.onnx": "b1f6ebc8d1ac7d54c697161864c4c7e5e17affb83714b88f15349c89f6feb3e7",
+    "converted\\pytorch\\mobilenet_v3_small.pt": "6b5433dfe5f70dc29ab42ac256609a76a48adb277bf5d215663fc1d05256caad",
+    "converted\\executorch\\mobilenet_v3_small.pte": "e8ff54859dd7e911c9130e0c4f00d89a27610302648292836c9249054db98498"
+  }
+}

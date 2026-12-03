@@ -1,0 +1,8 @@
+{
+  "checkpoint_sha256": "983f1562536e84ff750a1576fb08e54de751dbf2e17c0d8a4a13704341fdcd3d",
+  "artifact_sha256": "ece839c5581202890c8532fd9ca85e9769280e1e37f3d58e4d916c1fa5d3f72b",
+  "change": "torch checkpoint export",
+  "converter": "0.10.0",
+  "jax": "0.10.2",
+  "torch": "2.14.0+cpu"
+}

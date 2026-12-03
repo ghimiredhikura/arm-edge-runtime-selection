@@ -1,0 +1,12 @@
+{
+  "count": 300,
+  "seed": 260412,
+  "shape": [
+    300,
+    3,
+    224,
+    224
+  ],
+  "tensor_sha256": "8abb276f8a304baf8650e5497be5a678a624a0bc570454cce6e60053053109bb",
+  "npz_sha256": "05a9c4e1e5ef12863ace23a98d3f4b3f7e472c22ec7fe0eb35133860aeaba8f6"
+}

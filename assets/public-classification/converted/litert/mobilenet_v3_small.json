@@ -1,0 +1,5 @@
+{
+  "checkpoint_sha256": "047dcff4addef86ea5bc2eff13c9614dc11f47ab1160d0a71a25e7db994f4e1f",
+  "tflite_sha256": "c4e191adbe1db3ebb7bed4bc07a2e4133ae88f0f6ef5f5334f1f5292e472c051",
+  "torch": "2.14.0+cpu"
+}

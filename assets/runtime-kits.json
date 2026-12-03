@@ -1,0 +1,56 @@
+[
+  {
+    "repository": "ARM-software/armnn",
+    "tag": "v26.07",
+    "published": "2026-07-06T13:55:51Z",
+    "name": "MULTI_ISA-GCC11-ArmNN+ACL-linux-armv8a.tar.gz",
+    "sha256": "0a42bafd77722a0ab2b08bcfa8efe41441c237a11d9be00047cccfaf2cbe0876",
+    "publisher_digest": "sha256:0a42bafd77722a0ab2b08bcfa8efe41441c237a11d9be00047cccfaf2cbe0876",
+    "url": "https://github.com/ARM-software/armnn/releases/download/v26.07/MULTI_ISA-GCC11-ArmNN%2BACL-linux-armv8a.tar.gz"
+  },
+  {
+    "repository": "ARM-software/armnn",
+    "tag": "v26.07",
+    "published": "2026-07-06T13:55:51Z",
+    "name": "ArmNN-linux-x86_64.tar.gz",
+    "sha256": "c3a2465102449a7ad6431bf614d761b880a981db292cb5674f1442a478501a67",
+    "publisher_digest": "sha256:c3a2465102449a7ad6431bf614d761b880a981db292cb5674f1442a478501a67",
+    "url": "https://github.com/ARM-software/armnn/releases/download/v26.07/ArmNN-linux-x86_64.tar.gz"
+  },
+  {
+    "repository": "ARM-software/ComputeLibrary",
+    "tag": "v53.3.2",
+    "published": "2026-11-18T10:29:01Z",
+    "name": "arm_compute-v53.3.2-linux-aarch64-cpu-bin.tar.gz",
+    "sha256": "408cf4d5b3ea81031f915506f90977fba7549abc7dbff5929562b5767e215117",
+    "publisher_digest": "sha256:408cf4d5b3ea81031f915506f90977fba7549abc7dbff5929562b5767e215117",
+    "url": "https://github.com/ARM-software/ComputeLibrary/releases/download/v53.3.2/arm_compute-v53.3.2-linux-aarch64-cpu-bin.tar.gz"
+  },
+  {
+    "repository": "PaddlePaddle/Paddle-Lite",
+    "tag": "v2.12",
+    "published": "2022-11-18T12:18:16Z",
+    "name": "inference_lite_lib.armlinux.armv8.gcc.with_extra.tar.gz",
+    "sha256": "c333799d7bb0683ac661c37af2f94f322572103e9145dcbbde92c42aa2f53058",
+    "publisher_digest": null,
+    "url": "https://github.com/PaddlePaddle/Paddle-Lite/releases/download/v2.12/inference_lite_lib.armlinux.armv8.gcc.with_extra.tar.gz"
+  },
+  {
+    "repository": "PaddlePaddle/Paddle-Lite",
+    "tag": "v2.12",
+    "published": "2022-11-18T12:18:16Z",
+    "name": "opt_linux",
+    "sha256": "22d559c5a6466996cbd78b33ff4f41e03b5e5aadecd787127c05ec8425f36262",
+    "publisher_digest": null,
+    "url": "https://github.com/PaddlePaddle/Paddle-Lite/releases/download/v2.12/opt_linux"
+  },
+  {
+    "repository": "OAID/Tengine",
+    "tag": "latest",
+    "published": "2021-09-03T02:55:47Z",
+    "name": "convert_tool-x86_64.AppImage",
+    "sha256": "4f1d3f1a853245ce55e11524dd1b1bda695bccce358b94f3194ebda994f294e3",
+    "publisher_digest": null,
+    "url": "https://github.com/OAID/Tengine/releases/download/latest/convert_tool-x86_64.AppImage"
+  }
+]

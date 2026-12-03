@@ -1,0 +1,86 @@
+{
+  "board": "pi3",
+  "inputs": "assets/inputs.npz",
+  "models": [
+    "resnet18",
+    "mobilenet_v3_small",
+    "repvit_m0_9"
+  ],
+  "seeds": {
+    "A": 98101,
+    "screen": 54139,
+    "B": 91811
+  },
+  "cases": {
+    "resnet18": {
+      "onnxruntime": "assets/models/resnet18.onnx",
+      "opencv": "assets/models/resnet18.onnx",
+      "openvino": "assets/models/resnet18.onnx",
+      "mnn": "assets/models/resnet18.onnx",
+      "ncnn": "assets/models/resnet18.onnx"
+    },
+    "mobilenet_v3_small": {
+      "onnxruntime": "runs/pi3bplus-expanded-v1/assets/public-classification/models/mobilenet_v3_small.onnx",
+      "opencv": "runs/pi3bplus-expanded-v1/assets/public-classification/overrides/opencv/mobilenet_v3_small.onnx",
+      "openvino": "runs/pi3bplus-expanded-v1/assets/public-classification/models/mobilenet_v3_small.onnx",
+      "mnn": "runs/pi3bplus-expanded-v1/assets/public-classification/models/mobilenet_v3_small.onnx",
+      "ncnn": "runs/pi3bplus-expanded-v1/assets/public-classification/models/mobilenet_v3_small.onnx",
+      "litert": "runs/pi3bplus-expanded-v1/assets/public-classification/models/mobilenet_v3_small.onnx",
+      "pytorch": "runs/pi3bplus-expanded-v1/assets/public-classification/models/mobilenet_v3_small.onnx",
+      "executorch": "runs/pi3bplus-expanded-v1/assets/public-classification/models/mobilenet_v3_small.onnx"
+    },
+    "repvit_m0_9": {
+      "onnxruntime": "runs/pi3bplus-expanded-v1/assets/public-classification/models/repvit_m0_9.onnx",
+      "opencv": "runs/pi3bplus-expanded-v1/assets/public-classification/overrides/opencv/repvit_m0_9.onnx",
+      "openvino": "runs/pi3bplus-expanded-v1/assets/public-classification/models/repvit_m0_9.onnx",
+      "mnn": "runs/pi3bplus-expanded-v1/assets/public-classification/models/repvit_m0_9.onnx",
+      "ncnn": "runs/pi3bplus-expanded-v1/assets/public-classification/models/repvit_m0_9.onnx",
+      "litert": "runs/pi3bplus-expanded-v1/assets/public-classification/models/repvit_m0_9.onnx",
+      "pytorch": "runs/pi3bplus-expanded-v1/assets/public-classification/models/repvit_m0_9.onnx",
+      "executorch": "runs/pi3bplus-expanded-v1/assets/public-classification/models/repvit_m0_9.onnx"
+    }
+  },
+  "versions": {
+    "numpy": "2.5.5",
+    "onnx": "1.23.2",
+    "onnxruntime": "1.32.0",
+    "opencv-python-headless": "5.1.0.95",
+    "openvino": "2026.4.1",
+    "MNN": "3.6.2",
+    "ncnn": "1.0.20261020",
+    "ai-edge-litert": "2.4.1",
+    "torch": "2.15.0+cpu",
+    "executorch": "1.6.0+cpu"
+  },
+  "files": {
+    "assets/inputs.npz": "05a9c4e1e5ef12863ace23a98d3f4b3f7e472c22ec7fe0eb35133860aeaba8f6",
+    "assets/models/resnet18.onnx": "789b6f9066544307771973884ce47054fbbec90e8f621a1246b4327410015449",
+    "assets/converted/mnn/resnet18.mnn": "f1a8b9ab52f0cd71abab80103682fd0b5a57a66d0253781a7657da59f721dd49",
+    "assets/converted/ncnn/resnet18.bin": "03d6cad3d00fe89ceddae29bb38a1cb52e11e4542407fc3fafee742c2ab1f5b0",
+    "assets/converted/ncnn/resnet18.param": "7bd9a4bf56f7ad98dc72e2d04157c6edbcea88939c896e0b1a710cfa7580b7aa",
+    "runs/pi3bplus-expanded-v1/assets/public-classification/models/mobilenet_v3_small.onnx": "b1f6ebc8d1ac7d54c697161864c4c7e5e17affb83714b88f15349c89f6feb3e7",
+    "runs/pi3bplus-expanded-v1/assets/public-classification/overrides/opencv/mobilenet_v3_small.onnx": "e99fab2f1c00e7c04d230e518d08cc559601dca1b8a34f67d677526fa41ed66f",
+    "runs/pi3bplus-expanded-v1/assets/public-classification/converted/mnn/mobilenet_v3_small.mnn": "8cf29195be08e00923aa79b2610f581956e200c0aabedef69f25b19a981f4409",
+    "runs/pi3bplus-expanded-v1/assets/public-classification/converted/ncnn/mobilenet_v3_small.bin": "29afc69253d0f94a522466b91e144a360923e6edd5ec27f697a389844cab5f81",
+    "runs/pi3bplus-expanded-v1/assets/public-classification/converted/ncnn/mobilenet_v3_small.param": "a786ce0a2b8d600713641a588565861dbb7d46b173dbf82dea54be1a6b8b3132",
+    "runs/pi3bplus-expanded-v1/assets/public-classification/converted/litert/mobilenet_v3_small.tflite": "c4e191adbe1db3ebb7bed4bc07a2e4133ae88f0f6ef5f5334f1f5292e472c051",
+    "runs/pi3bplus-expanded-v1/assets/public-classification/converted/pytorch/mobilenet_v3_small.pt": "6b5433dfe5f70dc29ab42ac256609a76a48adb277bf5d215663fc1d05256caad",
+    "runs/pi3bplus-expanded-v1/assets/public-classification/converted/executorch/mobilenet_v3_small.pte": "e8ff54859dd7e911c9130e0c4f00d89a27610302648292836c9249054db98498",
+    "runs/pi3bplus-expanded-v1/assets/public-classification/models/repvit_m0_9.onnx": "dac4aba81e5f782718a162dee2cc02512924bba9e486d8e5f262a3f20b1c4e8c",
+    "runs/pi3bplus-expanded-v1/assets/public-classification/overrides/opencv/repvit_m0_9.onnx": "3e88fe1dcacb8cce35090090186b0efa503e0937a823ccc3d4975f975c7bb1ee",
+    "runs/pi3bplus-expanded-v1/assets/public-classification/converted/mnn/repvit_m0_9.mnn": "ec7703c9f3a874fc38e8c3c452c62a938583ff8b07dbf66fb3b5fe910b0a027c",
+    "runs/pi3bplus-expanded-v1/assets/public-classification/converted/ncnn/repvit_m0_9.bin": "5aa0369dd822c1f17c9b3e72e586390ac604a690fec06f79360fbe71f834b97f",
+    "runs/pi3bplus-expanded-v1/assets/public-classification/converted/ncnn/repvit_m0_9.param": "818dd4d6da8b4e22693a29c3de69f543fd33fd769230e9c652b27f318e3dd162",
+    "runs/pi3bplus-expanded-v1/assets/public-classification/converted/litert/repvit_m0_9.tflite": "716e365617d4424a5c6240ea94a9986cfa4a574890e32ab1547ca18fe5ef042a",
+    "runs/pi3bplus-expanded-v1/assets/public-classification/converted/pytorch/repvit_m0_9.pt": "2340e3ca37b33b747b0f4d1522d0601e0a0c2d16fbac3c6698795353cd85480a",
+    "runs/pi3bplus-expanded-v1/assets/public-classification/converted/executorch/repvit_m0_9.pte": "ae444a9bc0f1f5aec817c5d9d848771d345825006221371d95626f9e4d0c69d2"
+  },
+  "qualification": {
+    "pi3bplus-v1": "f20c9135a896d1de80586f51a18603125773e07b5529db76f993181a2058a762",
+    "pi3bplus-expanded-v1/mobilenetv3": "47b7512e69742bb968e1a69826290d7852b15bd7090d4da9ebfd5971bb971462",
+    "pi3bplus-expanded-v1/mobilenetv3-torch": "3cded442c1e1220ca7a92808acf14a4d24b6433851f95f4020bb45b7f982a30a",
+    "pi3bplus-expanded-v1/repvit": "bd4698d5e0ef827e47af91b7042351e7e71487dcbc11236d562bb274d3f9d71d",
+    "pi3bplus-expanded-v1/repvit-torch": "819610fc4bc93ec7a38ab7c91586763ea83f9338071080a56c0aeb874a1ec1cb"
+  },
+  "swap_policy": "record-only"
+}

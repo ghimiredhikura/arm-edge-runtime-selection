@@ -1,0 +1,18 @@
+{
+  "model": "repvit_m0_9",
+  "origin": "https://huggingface.co/timm/repvit_m0_9.dist_300e_in1k/tree/4985922f3d3ed4f3ad803a5f3c20701012da6904",
+  "checkpoint_sha256": "89440fd4da9cadffbf80c36b7aef1c3e4aefa133348e3d93f348112f8eff75f9",
+  "torch": "2.15.0+cpu",
+  "onnx": "1.23.2",
+  "onnxruntime": "1.32.0",
+  "onnx_parity": {
+    "samples": 300,
+    "top1_agreement": 1.0,
+    "max_abs_error": 1.811981201171875e-05
+  },
+  "artifacts": {
+    "models\\repvit_m0_9.onnx": "dac4aba81e5f782718a162dee2cc02512924bba9e486d8e5f262a3f20b1c4e8c",
+    "converted\\pytorch\\repvit_m0_9.pt": "2340e3ca37b33b747b0f4d1522d0601e0a0c2d16fbac3c6698795353cd85480a",
+    "converted\\executorch\\repvit_m0_9.pte": "ae444a9bc0f1f5aec817c5d9d848771d345825006221371d95626f9e4d0c69d2"
+  }
+}

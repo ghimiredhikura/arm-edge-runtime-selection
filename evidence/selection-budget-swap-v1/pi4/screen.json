@@ -1,0 +1,872 @@
+{
+  "seed": 75869,
+  "blocks": 1,
+  "warmup": 2,
+  "samples": 3,
+  "cases": [
+    [
+      "resnet18",
+      "onnxruntime"
+    ],
+    [
+      "resnet18",
+      "opencv"
+    ],
+    [
+      "resnet18",
+      "openvino"
+    ],
+    [
+      "resnet18",
+      "mnn"
+    ],
+    [
+      "resnet18",
+      "ncnn"
+    ],
+    [
+      "mobilenet_v3_small",
+      "onnxruntime"
+    ],
+    [
+      "mobilenet_v3_small",
+      "opencv"
+    ],
+    [
+      "mobilenet_v3_small",
+      "openvino"
+    ],
+    [
+      "mobilenet_v3_small",
+      "mnn"
+    ],
+    [
+      "mobilenet_v3_small",
+      "ncnn"
+    ],
+    [
+      "mobilenet_v3_small",
+      "litert"
+    ],
+    [
+      "mobilenet_v3_small",
+      "pytorch"
+    ],
+    [
+      "mobilenet_v3_small",
+      "executorch"
+    ],
+    [
+      "repvit_m0_9",
+      "onnxruntime"
+    ],
+    [
+      "repvit_m0_9",
+      "opencv"
+    ],
+    [
+      "repvit_m0_9",
+      "openvino"
+    ],
+    [
+      "repvit_m0_9",
+      "mnn"
+    ],
+    [
+      "repvit_m0_9",
+      "ncnn"
+    ],
+    [
+      "repvit_m0_9",
+      "litert"
+    ],
+    [
+      "repvit_m0_9",
+      "pytorch"
+    ],
+    [
+      "repvit_m0_9",
+      "executorch"
+    ]
+  ],
+  "rows": [
+    {
+      "model": "resnet18",
+      "engine": "openvino",
+      "threads": 4,
+      "block": 1,
+      "position": 1,
+      "setup_ns": 858603510,
+      "before": {
+        "temperatures_millideg_c": {
+          "thermal_zone0": "49173"
+        },
+        "frequencies_khz": {
+          "0": "1500000",
+          "1": "1500000",
+          "2": "1500000",
+          "3": "1500000"
+        }
+      },
+      "after": {
+        "temperatures_millideg_c": {
+          "thermal_zone0": "50147"
+        },
+        "frequencies_khz": {
+          "0": "1500000",
+          "1": "1500000",
+          "2": "1500000",
+          "3": "1500000"
+        }
+      },
+      "times": [
+        104093918,
+        104153974,
+        104038752
+      ],
+      "peak_rss_kib": 424400,
+      "worker_wall_ns": 3847562091
+    },
+    {
+      "model": "mobilenet_v3_small",
+      "engine": "onnxruntime",
+      "threads": 4,
+      "block": 1,
+      "position": 2,
+      "setup_ns": 205339136,
+      "before": {
+        "temperatures_millideg_c": {
+          "thermal_zone0": "48686"
+        },
+        "frequencies_khz": {
+          "0": "1500000",
+          "1": "1500000",
+          "2": "1500000",
+          "3": "1500000"
+        }
+      },
+      "after": {
+        "temperatures_millideg_c": {
+          "thermal_zone0": "49173"
+        },
+        "frequencies_khz": {
+          "0": "1500000",
+          "1": "1500000",
+          "2": "1500000",
+          "3": "1500000"
+        }
+      },
+      "times": [
+        21071519,
+        21033834,
+        21064426
+      ],
+      "peak_rss_kib": 226960,
+      "worker_wall_ns": 833813262
+    },
+    {
+      "model": "mobilenet_v3_small",
+      "engine": "executorch",
+      "threads": 4,
+      "block": 1,
+      "position": 3,
+      "setup_ns": 3948023093,
+      "before": {
+        "temperatures_millideg_c": {
+          "thermal_zone0": "47712"
+        },
+        "frequencies_khz": {
+          "0": "1500000",
+          "1": "1500000",
+          "2": "1500000",
+          "3": "1500000"
+        }
+      },
+      "after": {
+        "temperatures_millideg_c": {
+          "thermal_zone0": "47712"
+        },
+        "frequencies_khz": {
+          "0": "1500000",
+          "1": "1500000",
+          "2": "1500000",
+          "3": "1500000"
+        }
+      },
+      "times": [
+        12606363,
+        12703733,
+        12698622
+      ],
+      "peak_rss_kib": 265580,
+      "worker_wall_ns": 5387627419
+    },
+    {
+      "model": "repvit_m0_9",
+      "engine": "executorch",
+      "threads": 4,
+      "block": 1,
+      "position": 4,
+      "setup_ns": 3970765192,
+      "before": {
+        "temperatures_millideg_c": {
+          "thermal_zone0": "47712"
+        },
+        "frequencies_khz": {
+          "0": "1500000",
+          "1": "1500000",
+          "2": "1500000",
+          "3": "1500000"
+        }
+      },
+      "after": {
+        "temperatures_millideg_c": {
+          "thermal_zone0": "48199"
+        },
+        "frequencies_khz": {
+          "0": "1500000",
+          "1": "1500000",
+          "2": "1500000",
+          "3": "1500000"
+        }
+      },
+      "times": [
+        79169319,
+        79346836,
+        79243985
+      ],
+      "peak_rss_kib": 284036,
+      "worker_wall_ns": 5752263575
+    },
+    {
+      "model": "mobilenet_v3_small",
+      "engine": "ncnn",
+      "threads": 4,
+      "block": 1,
+      "position": 5,
+      "setup_ns": 44816701,
+      "before": {
+        "temperatures_millideg_c": {
+          "thermal_zone0": "46738"
+        },
+        "frequencies_khz": {
+          "0": "1500000",
+          "1": "1500000",
+          "2": "1500000",
+          "3": "1500000"
+        }
+      },
+      "after": {
+        "temperatures_millideg_c": {
+          "thermal_zone0": "47712"
+        },
+        "frequencies_khz": {
+          "0": "1500000",
+          "1": "1500000",
+          "2": "1500000",
+          "3": "1500000"
+        }
+      },
+      "times": [
+        15603229,
+        14991752,
+        15008140
+      ],
+      "peak_rss_kib": 226960,
+      "worker_wall_ns": 600184201
+    },
+    {
+      "model": "resnet18",
+      "engine": "opencv",
+      "threads": 4,
+      "block": 1,
+      "position": 6,
+      "setup_ns": 298335383,
+      "before": {
+        "temperatures_millideg_c": {
+          "thermal_zone0": "50147"
+        },
+        "frequencies_khz": {
+          "0": "1500000",
+          "1": "1500000",
+          "2": "1500000",
+          "3": "1500000"
+        }
+      },
+      "after": {
+        "temperatures_millideg_c": {
+          "thermal_zone0": "50634"
+        },
+        "frequencies_khz": {
+          "0": "1500000",
+          "1": "1500000",
+          "2": "1500000",
+          "3": "1500000"
+        }
+      },
+      "times": [
+        190694252,
+        191032101,
+        190822695
+      ],
+      "peak_rss_kib": 226960,
+      "worker_wall_ns": 1753084330
+    },
+    {
+      "model": "repvit_m0_9",
+      "engine": "mnn",
+      "threads": 4,
+      "block": 1,
+      "position": 7,
+      "setup_ns": 132918413,
+      "before": {
+        "temperatures_millideg_c": {
+          "thermal_zone0": "50147"
+        },
+        "frequencies_khz": {
+          "0": "1500000",
+          "1": "1500000",
+          "2": "1500000",
+          "3": "1500000"
+        }
+      },
+      "after": {
+        "temperatures_millideg_c": {
+          "thermal_zone0": "50147"
+        },
+        "frequencies_khz": {
+          "0": "1500000",
+          "1": "1500000",
+          "2": "1500000",
+          "3": "1500000"
+        }
+      },
+      "times": [
+        117947346,
+        120651750,
+        117519516
+      ],
+      "peak_rss_kib": 226960,
+      "worker_wall_ns": 1210454397
+    },
+    {
+      "model": "resnet18",
+      "engine": "onnxruntime",
+      "threads": 4,
+      "block": 1,
+      "position": 8,
+      "setup_ns": 296584859,
+      "before": {
+        "temperatures_millideg_c": {
+          "thermal_zone0": "47712"
+        },
+        "frequencies_khz": {
+          "0": "1500000",
+          "1": "1500000",
+          "2": "1500000",
+          "3": "1500000"
+        }
+      },
+      "after": {
+        "temperatures_millideg_c": {
+          "thermal_zone0": "48199"
+        },
+        "frequencies_khz": {
+          "0": "1500000",
+          "1": "1500000",
+          "2": "1500000",
+          "3": "1500000"
+        }
+      },
+      "times": [
+        160593101,
+        160861858,
+        160972098
+      ],
+      "peak_rss_kib": 226960,
+      "worker_wall_ns": 1684757444
+    },
+    {
+      "model": "repvit_m0_9",
+      "engine": "onnxruntime",
+      "threads": 4,
+      "block": 1,
+      "position": 9,
+      "setup_ns": 310900320,
+      "before": {
+        "temperatures_millideg_c": {
+          "thermal_zone0": "48199"
+        },
+        "frequencies_khz": {
+          "0": "1500000",
+          "1": "1500000",
+          "2": "1500000",
+          "3": "1500000"
+        }
+      },
+      "after": {
+        "temperatures_millideg_c": {
+          "thermal_zone0": "48686"
+        },
+        "frequencies_khz": {
+          "0": "1500000",
+          "1": "1500000",
+          "2": "1500000",
+          "3": "1500000"
+        }
+      },
+      "times": [
+        147282392,
+        144810189,
+        144883652
+      ],
+      "peak_rss_kib": 226960,
+      "worker_wall_ns": 1578187157
+    },
+    {
+      "model": "mobilenet_v3_small",
+      "engine": "openvino",
+      "threads": 4,
+      "block": 1,
+      "position": 10,
+      "setup_ns": 1093541932,
+      "before": {
+        "temperatures_millideg_c": {
+          "thermal_zone0": "48686"
+        },
+        "frequencies_khz": {
+          "0": "1500000",
+          "1": "1500000",
+          "2": "1500000",
+          "3": "1500000"
+        }
+      },
+      "after": {
+        "temperatures_millideg_c": {
+          "thermal_zone0": "48686"
+        },
+        "frequencies_khz": {
+          "0": "1500000",
+          "1": "1500000",
+          "2": "1500000",
+          "3": "1500000"
+        }
+      },
+      "times": [
+        16099817,
+        16085225,
+        15680024
+      ],
+      "peak_rss_kib": 226960,
+      "worker_wall_ns": 1755862234
+    },
+    {
+      "model": "repvit_m0_9",
+      "engine": "openvino",
+      "threads": 4,
+      "block": 1,
+      "position": 11,
+      "setup_ns": 2285550159,
+      "before": {
+        "temperatures_millideg_c": {
+          "thermal_zone0": "49173"
+        },
+        "frequencies_khz": {
+          "0": "1500000",
+          "1": "1500000",
+          "2": "1500000",
+          "3": "1500000"
+        }
+      },
+      "after": {
+        "temperatures_millideg_c": {
+          "thermal_zone0": "49173"
+        },
+        "frequencies_khz": {
+          "0": "1500000",
+          "1": "1500000",
+          "2": "1500000",
+          "3": "1500000"
+        }
+      },
+      "times": [
+        97488840,
+        97362212,
+        97128566
+      ],
+      "peak_rss_kib": 226960,
+      "worker_wall_ns": 3401545932
+    },
+    {
+      "model": "mobilenet_v3_small",
+      "engine": "opencv",
+      "threads": 4,
+      "block": 1,
+      "position": 12,
+      "setup_ns": 117449387,
+      "before": {
+        "temperatures_millideg_c": {
+          "thermal_zone0": "47712"
+        },
+        "frequencies_khz": {
+          "0": "1500000",
+          "1": "1500000",
+          "2": "1500000",
+          "3": "1500000"
+        }
+      },
+      "after": {
+        "temperatures_millideg_c": {
+          "thermal_zone0": "48686"
+        },
+        "frequencies_khz": {
+          "0": "1500000",
+          "1": "1500000",
+          "2": "1500000",
+          "3": "1500000"
+        }
+      },
+      "times": [
+        14038222,
+        13887964,
+        13908001
+      ],
+      "peak_rss_kib": 226960,
+      "worker_wall_ns": 687082403
+    },
+    {
+      "model": "mobilenet_v3_small",
+      "engine": "pytorch",
+      "threads": 4,
+      "block": 1,
+      "position": 13,
+      "setup_ns": 4321122572,
+      "before": {
+        "temperatures_millideg_c": {
+          "thermal_zone0": "47712"
+        },
+        "frequencies_khz": {
+          "0": "1500000",
+          "1": "1500000",
+          "2": "1500000",
+          "3": "1500000"
+        }
+      },
+      "after": {
+        "temperatures_millideg_c": {
+          "thermal_zone0": "46738"
+        },
+        "frequencies_khz": {
+          "0": "1500000",
+          "1": "1500000",
+          "2": "1500000",
+          "3": "1500000"
+        }
+      },
+      "times": [
+        54839696,
+        54829659,
+        54753159
+      ],
+      "peak_rss_kib": 293136,
+      "worker_wall_ns": 6625394565
+    },
+    {
+      "model": "repvit_m0_9",
+      "engine": "opencv",
+      "threads": 4,
+      "block": 1,
+      "position": 14,
+      "setup_ns": 372703739,
+      "before": {
+        "temperatures_millideg_c": {
+          "thermal_zone0": "48686"
+        },
+        "frequencies_khz": {
+          "0": "1500000",
+          "1": "1500000",
+          "2": "1500000",
+          "3": "1500000"
+        }
+      },
+      "after": {
+        "temperatures_millideg_c": {
+          "thermal_zone0": "49660"
+        },
+        "frequencies_khz": {
+          "0": "1500000",
+          "1": "1500000",
+          "2": "1500000",
+          "3": "1500000"
+        }
+      },
+      "times": [
+        104762654,
+        102341340,
+        102685095
+      ],
+      "peak_rss_kib": 226960,
+      "worker_wall_ns": 1389723703
+    },
+    {
+      "model": "repvit_m0_9",
+      "engine": "pytorch",
+      "threads": 4,
+      "block": 1,
+      "position": 15,
+      "setup_ns": 5036924564,
+      "before": {
+        "temperatures_millideg_c": {
+          "thermal_zone0": "48199"
+        },
+        "frequencies_khz": {
+          "0": "1500000",
+          "1": "1500000",
+          "2": "1500000",
+          "3": "1500000"
+        }
+      },
+      "after": {
+        "temperatures_millideg_c": {
+          "thermal_zone0": "50147"
+        },
+        "frequencies_khz": {
+          "0": "1500000",
+          "1": "1500000",
+          "2": "1500000",
+          "3": "1500000"
+        }
+      },
+      "times": [
+        281817218,
+        279170368,
+        278456207
+      ],
+      "peak_rss_kib": 332588,
+      "worker_wall_ns": 9435144065
+    },
+    {
+      "model": "resnet18",
+      "engine": "ncnn",
+      "threads": 4,
+      "block": 1,
+      "position": 16,
+      "setup_ns": 606392986,
+      "before": {
+        "temperatures_millideg_c": {
+          "thermal_zone0": "48686"
+        },
+        "frequencies_khz": {
+          "0": "1500000",
+          "1": "1500000",
+          "2": "1500000",
+          "3": "1500000"
+        }
+      },
+      "after": {
+        "temperatures_millideg_c": {
+          "thermal_zone0": "48686"
+        },
+        "frequencies_khz": {
+          "0": "1500000",
+          "1": "1500000",
+          "2": "1500000",
+          "3": "1500000"
+        }
+      },
+      "times": [
+        116061194,
+        116022917,
+        116259989
+      ],
+      "peak_rss_kib": 226960,
+      "worker_wall_ns": 1701303203
+    },
+    {
+      "model": "resnet18",
+      "engine": "mnn",
+      "threads": 4,
+      "block": 1,
+      "position": 17,
+      "setup_ns": 1659100296,
+      "before": {
+        "temperatures_millideg_c": {
+          "thermal_zone0": "48686"
+        },
+        "frequencies_khz": {
+          "0": "1500000",
+          "1": "1500000",
+          "2": "1500000",
+          "3": "1500000"
+        }
+      },
+      "after": {
+        "temperatures_millideg_c": {
+          "thermal_zone0": "48686"
+        },
+        "frequencies_khz": {
+          "0": "1500000",
+          "1": "1500000",
+          "2": "1500000",
+          "3": "1500000"
+        }
+      },
+      "times": [
+        118930708,
+        121090802,
+        117408943
+      ],
+      "peak_rss_kib": 226960,
+      "worker_wall_ns": 2755763129
+    },
+    {
+      "model": "mobilenet_v3_small",
+      "engine": "mnn",
+      "threads": 4,
+      "block": 1,
+      "position": 18,
+      "setup_ns": 67009378,
+      "before": {
+        "temperatures_millideg_c": {
+          "thermal_zone0": "47712"
+        },
+        "frequencies_khz": {
+          "0": "1500000",
+          "1": "1500000",
+          "2": "1500000",
+          "3": "1500000"
+        }
+      },
+      "after": {
+        "temperatures_millideg_c": {
+          "thermal_zone0": "48199"
+        },
+        "frequencies_khz": {
+          "0": "1500000",
+          "1": "1500000",
+          "2": "1500000",
+          "3": "1500000"
+        }
+      },
+      "times": [
+        12522234,
+        11939961,
+        12287255
+      ],
+      "peak_rss_kib": 226960,
+      "worker_wall_ns": 601781115
+    },
+    {
+      "model": "mobilenet_v3_small",
+      "engine": "litert",
+      "threads": 4,
+      "block": 1,
+      "position": 19,
+      "setup_ns": 35972716,
+      "before": {
+        "temperatures_millideg_c": {
+          "thermal_zone0": "47712"
+        },
+        "frequencies_khz": {
+          "0": "1500000",
+          "1": "1500000",
+          "2": "1500000",
+          "3": "1500000"
+        }
+      },
+      "after": {
+        "temperatures_millideg_c": {
+          "thermal_zone0": "48686"
+        },
+        "frequencies_khz": {
+          "0": "1500000",
+          "1": "1500000",
+          "2": "1500000",
+          "3": "1500000"
+        }
+      },
+      "times": [
+        11516335,
+        11328911,
+        11599038
+      ],
+      "peak_rss_kib": 226960,
+      "worker_wall_ns": 564549205
+    },
+    {
+      "model": "repvit_m0_9",
+      "engine": "ncnn",
+      "threads": 4,
+      "block": 1,
+      "position": 20,
+      "setup_ns": 65638370,
+      "before": {
+        "temperatures_millideg_c": {
+          "thermal_zone0": "49660"
+        },
+        "frequencies_khz": {
+          "0": "1500000",
+          "1": "1500000",
+          "2": "1500000",
+          "3": "1500000"
+        }
+      },
+      "after": {
+        "temperatures_millideg_c": {
+          "thermal_zone0": "49660"
+        },
+        "frequencies_khz": {
+          "0": "1500000",
+          "1": "1500000",
+          "2": "1500000",
+          "3": "1500000"
+        }
+      },
+      "times": [
+        118048863,
+        117803477,
+        117984457
+      ],
+      "peak_rss_kib": 226960,
+      "worker_wall_ns": 1143464501
+    },
+    {
+      "model": "repvit_m0_9",
+      "engine": "litert",
+      "threads": 4,
+      "block": 1,
+      "position": 21,
+      "setup_ns": 78932321,
+      "before": {
+        "temperatures_millideg_c": {
+          "thermal_zone0": "49660"
+        },
+        "frequencies_khz": {
+          "0": "1500000",
+          "1": "1500000",
+          "2": "1500000",
+          "3": "1500000"
+        }
+      },
+      "after": {
+        "temperatures_millideg_c": {
+          "thermal_zone0": "49660"
+        },
+        "frequencies_khz": {
+          "0": "1500000",
+          "1": "1500000",
+          "2": "1500000",
+          "3": "1500000"
+        }
+      },
+      "times": [
+        104043974,
+        82418219,
+        82314738
+      ],
+      "peak_rss_kib": 226960,
+      "worker_wall_ns": 1058145027
+    }
+  ],
+  "incomplete": []
+}

@@ -1,0 +1,11 @@
+ARG DEBIAN_BASE=debian@sha256:8aa5a7bf5a1955bddbe7d74fcdd0b91ab30e74362a8b73af672b0481b35b44a0
+FROM ${DEBIAN_BASE}
+RUN apt-get update && apt-get install -y --no-install-recommends \
+    python3-venv ca-certificates libgomp1 g++ make \
+    && rm -rf /var/lib/apt/lists/*
+COPY requirements/arm-cpu.txt /tmp/requirements.txt
+RUN python3 -m venv /opt/fgcs-upgrade \
+    && /opt/fgcs-upgrade/bin/python -m pip install --no-cache-dir --only-binary=:all: -r /tmp/requirements.txt \
+    && /opt/fgcs-upgrade/bin/python -m pip check \
+    && /opt/fgcs-upgrade/bin/python -m pip freeze > /opt/fgcs-upgrade/freeze.txt
+ENV PATH="/opt/fgcs-upgrade/bin:${PATH}"

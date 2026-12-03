@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "If you use these benchmarks, please cite this repository."
+title: "When Runtime Choices Transfer Across ARM Edge Deployments"
+type: software
+version: "1.0.0"
+date-released: "2026-12-03"
+repository-code: "https://github.com/ghimiredhikura/arm-edge-runtime-selection"
+url: "https://github.com/ghimiredhikura/arm-edge-runtime-selection/releases/tag/v1.0.0"
+authors:
+  - family-names: Ghimire
+    given-names: Deepak
+  - family-names: Kim
+    given-names: Seong-heum
+    orcid: "https://orcid.org/0000-0003-2551-0157"
+  - family-names: Kim
+    given-names: Byoungjun
+  - family-names: Jeong
+    given-names: Seonghwan

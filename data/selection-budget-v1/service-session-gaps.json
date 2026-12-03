@@ -1,0 +1,9 @@
+{
+  "pi4": {
+    "service-cpu": 22271.0
+  },
+  "orin": {
+    "service-cpu": 29306.0,
+    "service-gpu": 31164.0
+  }
+}

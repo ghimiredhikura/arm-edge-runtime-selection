@@ -1,0 +1,1481 @@
+{
+  "nano": {
+    "qualification": [
+      {
+        "name": "yunet-320-onnxruntime-1t",
+        "passed": true
+      },
+      {
+        "name": "yunet-320-onnxruntime-4t",
+        "passed": true
+      },
+      {
+        "name": "yunet-320-opencv-1t",
+        "passed": true
+      },
+      {
+        "name": "yunet-320-opencv-4t",
+        "passed": true
+      },
+      {
+        "name": "yunet-320-openvino-1t",
+        "passed": true
+      },
+      {
+        "name": "yunet-320-openvino-4t",
+        "passed": true
+      },
+      {
+        "name": "yunet-640-onnxruntime-1t",
+        "passed": true
+      },
+      {
+        "name": "yunet-640-onnxruntime-4t",
+        "passed": true
+      },
+      {
+        "name": "yunet-640-opencv-1t",
+        "passed": true
+      },
+      {
+        "name": "yunet-640-opencv-4t",
+        "passed": true
+      },
+      {
+        "name": "yunet-640-openvino-1t",
+        "passed": true
+      },
+      {
+        "name": "yunet-640-openvino-4t",
+        "passed": true
+      },
+      {
+        "name": "yolox-640-onnxruntime-1t",
+        "passed": true
+      },
+      {
+        "name": "yolox-640-onnxruntime-4t",
+        "passed": true
+      },
+      {
+        "name": "yolox-640-opencv-1t",
+        "passed": true
+      },
+      {
+        "name": "yolox-640-opencv-4t",
+        "passed": true
+      },
+      {
+        "name": "yolox-640-openvino-1t",
+        "passed": true
+      },
+      {
+        "name": "yolox-640-openvino-4t",
+        "passed": true
+      }
+    ],
+    "report": [
+      {
+        "model": "yolox",
+        "size": 640,
+        "engine": "onnxruntime",
+        "threads": 1,
+        "accuracy": {
+          "dataset": "COCO val2017",
+          "images": 240,
+          "AP_0.50_0.95": 0.4238592576607921,
+          "AP_0.50": 0.5740935430617389,
+          "scope": "COCO bbox evaluation on the declared subset"
+        },
+        "median_pipeline_ms": 4056.9329005,
+        "p95_pipeline_ms": 4104.615475500001,
+        "mean_pipeline_fps": 0.24637242492015932,
+        "median_peak_rss_mib": 219.201171875,
+        "mean_stage_ms": {
+          "decode_jpeg": 8.600878291666666,
+          "preprocess": 5.584445104166667,
+          "inference": 4033.4912266145834,
+          "postprocess": 11.21924696875
+        }
+      },
+      {
+        "model": "yolox",
+        "size": 640,
+        "engine": "onnxruntime",
+        "threads": 4,
+        "accuracy": {
+          "dataset": "COCO val2017",
+          "images": 240,
+          "AP_0.50_0.95": 0.4238592576607921,
+          "AP_0.50": 0.5740935430617389,
+          "scope": "COCO bbox evaluation on the declared subset"
+        },
+        "median_pipeline_ms": 1194.82505,
+        "p95_pipeline_ms": 1222.4635237500001,
+        "mean_pipeline_fps": 0.8372809771843517,
+        "median_peak_rss_mib": 223.771484375,
+        "mean_stage_ms": {
+          "decode_jpeg": 8.5752786875,
+          "preprocess": 5.083925520833333,
+          "inference": 1169.48270571875,
+          "postprocess": 11.200284927083334
+        }
+      },
+      {
+        "model": "yolox",
+        "size": 640,
+        "engine": "opencv",
+        "threads": 1,
+        "accuracy": {
+          "dataset": "COCO val2017",
+          "images": 240,
+          "AP_0.50_0.95": 0.4238591920730428,
+          "AP_0.50": 0.5740935430617389,
+          "scope": "COCO bbox evaluation on the declared subset"
+        },
+        "median_pipeline_ms": 5947.728267,
+        "p95_pipeline_ms": 6022.84446675,
+        "mean_pipeline_fps": 0.16806285009044458,
+        "median_peak_rss_mib": 166.091796875,
+        "mean_stage_ms": {
+          "decode_jpeg": 8.5306193125,
+          "preprocess": 5.26887853125,
+          "inference": 5925.431246072917,
+          "postprocess": 10.924209791666666
+        }
+      },
+      {
+        "model": "yolox",
+        "size": 640,
+        "engine": "opencv",
+        "threads": 4,
+        "accuracy": {
+          "dataset": "COCO val2017",
+          "images": 240,
+          "AP_0.50_0.95": 0.4238591920730428,
+          "AP_0.50": 0.5740935430617389,
+          "scope": "COCO bbox evaluation on the declared subset"
+        },
+        "median_pipeline_ms": 1626.7503035,
+        "p95_pipeline_ms": 1644.1178347500002,
+        "mean_pipeline_fps": 0.6133651988783971,
+        "median_peak_rss_mib": 169.177734375,
+        "mean_stage_ms": {
+          "decode_jpeg": 8.705098708333335,
+          "preprocess": 4.735399739583333,
+          "inference": 1605.9665483645833,
+          "postprocess": 10.943031458333333
+        }
+      },
+      {
+        "model": "yolox",
+        "size": 640,
+        "engine": "openvino",
+        "threads": 1,
+        "accuracy": {
+          "dataset": "COCO val2017",
+          "images": 240,
+          "AP_0.50_0.95": 0.4238591920730428,
+          "AP_0.50": 0.5740935430617389,
+          "scope": "COCO bbox evaluation on the declared subset"
+        },
+        "median_pipeline_ms": 3035.3533745,
+        "p95_pipeline_ms": 3074.50590275,
+        "mean_pipeline_fps": 0.3285169155219567,
+        "median_peak_rss_mib": 463.72265625,
+        "mean_stage_ms": {
+          "decode_jpeg": 8.588649791666667,
+          "preprocess": 5.182427145833333,
+          "inference": 3019.1267405,
+          "postprocess": 11.085468510416666
+        }
+      },
+      {
+        "model": "yolox",
+        "size": 640,
+        "engine": "openvino",
+        "threads": 4,
+        "accuracy": {
+          "dataset": "COCO val2017",
+          "images": 240,
+          "AP_0.50_0.95": 0.4238591920730428,
+          "AP_0.50": 0.5740935430617389,
+          "scope": "COCO bbox evaluation on the declared subset"
+        },
+        "median_pipeline_ms": 919.6500525,
+        "p95_pipeline_ms": 985.66313125,
+        "mean_pipeline_fps": 1.0720392645181425,
+        "median_peak_rss_mib": 470.748046875,
+        "mean_stage_ms": {
+          "decode_jpeg": 8.588698447916666,
+          "preprocess": 6.11729453125,
+          "inference": 906.9707624270834,
+          "postprocess": 11.1248994375
+        }
+      },
+      {
+        "model": "yunet",
+        "size": 320,
+        "engine": "onnxruntime",
+        "threads": 1,
+        "accuracy": {
+          "dataset": "WIDER FACE validation subset",
+          "images": 240,
+          "AP_0.50_0.95": 0.14804689295900647,
+          "AP_0.50": 0.3271342293782567,
+          "scope": "COCO bbox evaluation on the declared subset"
+        },
+        "median_pipeline_ms": 69.055181,
+        "p95_pipeline_ms": 79.23831424999999,
+        "mean_pipeline_fps": 14.468154606369767,
+        "median_peak_rss_mib": 106.48046875,
+        "mean_stage_ms": {
+          "decode_jpeg": 12.747527864583335,
+          "preprocess": 3.4645765416666667,
+          "inference": 43.5097015,
+          "postprocess": 9.395509135416667
+        }
+      },
+      {
+        "model": "yunet",
+        "size": 320,
+        "engine": "onnxruntime",
+        "threads": 4,
+        "accuracy": {
+          "dataset": "WIDER FACE validation subset",
+          "images": 240,
+          "AP_0.50_0.95": 0.14804689295900647,
+          "AP_0.50": 0.3271342293782567,
+          "scope": "COCO bbox evaluation on the declared subset"
+        },
+        "median_pipeline_ms": 45.2851905,
+        "p95_pipeline_ms": 55.312884499999996,
+        "mean_pipeline_fps": 22.022063215569823,
+        "median_peak_rss_mib": 109.52734375,
+        "mean_stage_ms": {
+          "decode_jpeg": 12.845447104166666,
+          "preprocess": 3.42860725,
+          "inference": 19.71596601041667,
+          "postprocess": 9.418985604166666
+        }
+      },
+      {
+        "model": "yunet",
+        "size": 320,
+        "engine": "opencv",
+        "threads": 1,
+        "accuracy": {
+          "dataset": "WIDER FACE validation subset",
+          "images": 240,
+          "AP_0.50_0.95": 0.14804689295900647,
+          "AP_0.50": 0.3271342293782567,
+          "scope": "COCO bbox evaluation on the declared subset"
+        },
+        "median_pipeline_ms": 81.781993,
+        "p95_pipeline_ms": 96.87201725,
+        "mean_pipeline_fps": 12.068390731522381,
+        "median_peak_rss_mib": 77.693359375,
+        "mean_stage_ms": {
+          "decode_jpeg": 12.83796434375,
+          "preprocess": 3.8962690104166664,
+          "inference": 56.8638665,
+          "postprocess": 9.262989270833334
+        }
+      },
+      {
+        "model": "yunet",
+        "size": 320,
+        "engine": "opencv",
+        "threads": 4,
+        "accuracy": {
+          "dataset": "WIDER FACE validation subset",
+          "images": 240,
+          "AP_0.50_0.95": 0.14804689295900647,
+          "AP_0.50": 0.3271342293782567,
+          "scope": "COCO bbox evaluation on the declared subset"
+        },
+        "median_pipeline_ms": 42.3722745,
+        "p95_pipeline_ms": 61.0313485,
+        "mean_pipeline_fps": 22.772311626220148,
+        "median_peak_rss_mib": 80.619140625,
+        "mean_stage_ms": {
+          "decode_jpeg": 12.857575229166667,
+          "preprocess": 3.3369042604166665,
+          "inference": 18.31480096875,
+          "postprocess": 9.4036966875
+        }
+      },
+      {
+        "model": "yunet",
+        "size": 320,
+        "engine": "openvino",
+        "threads": 1,
+        "accuracy": {
+          "dataset": "WIDER FACE validation subset",
+          "images": 240,
+          "AP_0.50_0.95": 0.14804689295900647,
+          "AP_0.50": 0.3271342293782567,
+          "scope": "COCO bbox evaluation on the declared subset"
+        },
+        "median_pipeline_ms": 68.241209,
+        "p95_pipeline_ms": 82.03448375,
+        "mean_pipeline_fps": 14.478042282030296,
+        "median_peak_rss_mib": 139.21875,
+        "mean_stage_ms": {
+          "decode_jpeg": 12.669066729166666,
+          "preprocess": 3.3810721979166667,
+          "inference": 43.63866028125,
+          "postprocess": 9.38131265625
+        }
+      },
+      {
+        "model": "yunet",
+        "size": 320,
+        "engine": "openvino",
+        "threads": 4,
+        "accuracy": {
+          "dataset": "WIDER FACE validation subset",
+          "images": 240,
+          "AP_0.50_0.95": 0.14804689295900647,
+          "AP_0.50": 0.3271342293782567,
+          "scope": "COCO bbox evaluation on the declared subset"
+        },
+        "median_pipeline_ms": 43.969672,
+        "p95_pipeline_ms": 57.071003999999995,
+        "mean_pipeline_fps": 22.479973550475254,
+        "median_peak_rss_mib": 144.626953125,
+        "mean_stage_ms": {
+          "decode_jpeg": 12.90240234375,
+          "preprocess": 3.40991503125,
+          "inference": 18.737726260416668,
+          "postprocess": 9.43399446875
+        }
+      },
+      {
+        "model": "yunet",
+        "size": 640,
+        "engine": "onnxruntime",
+        "threads": 1,
+        "accuracy": {
+          "dataset": "WIDER FACE validation subset",
+          "images": 240,
+          "AP_0.50_0.95": 0.27761135870171555,
+          "AP_0.50": 0.5518616947564785,
+          "scope": "COCO bbox evaluation on the declared subset"
+        },
+        "median_pipeline_ms": 207.9215035,
+        "p95_pipeline_ms": 262.532601,
+        "mean_pipeline_fps": 4.675091282548862,
+        "median_peak_rss_mib": 132.802734375,
+        "mean_stage_ms": {
+          "decode_jpeg": 11.92151584375,
+          "preprocess": 6.81277225,
+          "inference": 176.71829390625,
+          "postprocess": 18.44698478125
+        }
+      },
+      {
+        "model": "yunet",
+        "size": 640,
+        "engine": "onnxruntime",
+        "threads": 4,
+        "accuracy": {
+          "dataset": "WIDER FACE validation subset",
+          "images": 240,
+          "AP_0.50_0.95": 0.27761135870171555,
+          "AP_0.50": 0.5518616947564785,
+          "scope": "COCO bbox evaluation on the declared subset"
+        },
+        "median_pipeline_ms": 96.676142,
+        "p95_pipeline_ms": 149.99900699999998,
+        "mean_pipeline_fps": 9.684993897769337,
+        "median_peak_rss_mib": 136.38671875,
+        "mean_stage_ms": {
+          "decode_jpeg": 11.926264708333333,
+          "preprocess": 5.74112440625,
+          "inference": 67.05630044791667,
+          "postprocess": 18.52882773958333
+        }
+      },
+      {
+        "model": "yunet",
+        "size": 640,
+        "engine": "opencv",
+        "threads": 1,
+        "accuracy": {
+          "dataset": "WIDER FACE validation subset",
+          "images": 240,
+          "AP_0.50_0.95": 0.27761135870171555,
+          "AP_0.50": 0.5518616947564785,
+          "scope": "COCO bbox evaluation on the declared subset"
+        },
+        "median_pipeline_ms": 266.161451,
+        "p95_pipeline_ms": 310.11440250000004,
+        "mean_pipeline_fps": 3.6774165142049777,
+        "median_peak_rss_mib": 107.259765625,
+        "mean_stage_ms": {
+          "decode_jpeg": 12.488643020833335,
+          "preprocess": 6.8297384375,
+          "inference": 234.65753467708333,
+          "postprocess": 17.954118479166667
+        }
+      },
+      {
+        "model": "yunet",
+        "size": 640,
+        "engine": "opencv",
+        "threads": 4,
+        "accuracy": {
+          "dataset": "WIDER FACE validation subset",
+          "images": 240,
+          "AP_0.50_0.95": 0.27761135870171555,
+          "AP_0.50": 0.5518616947564785,
+          "scope": "COCO bbox evaluation on the declared subset"
+        },
+        "median_pipeline_ms": 105.270785,
+        "p95_pipeline_ms": 148.63521674999998,
+        "mean_pipeline_fps": 8.987257094829397,
+        "median_peak_rss_mib": 110.1875,
+        "mean_stage_ms": {
+          "decode_jpeg": 12.642287427083334,
+          "preprocess": 5.637861510416667,
+          "inference": 75.01495661458333,
+          "postprocess": 17.9735484375
+        }
+      },
+      {
+        "model": "yunet",
+        "size": 640,
+        "engine": "openvino",
+        "threads": 1,
+        "accuracy": {
+          "dataset": "WIDER FACE validation subset",
+          "images": 240,
+          "AP_0.50_0.95": 0.27761135870171555,
+          "AP_0.50": 0.5518616947564785,
+          "scope": "COCO bbox evaluation on the declared subset"
+        },
+        "median_pipeline_ms": 203.39462650000002,
+        "p95_pipeline_ms": 246.71234850000002,
+        "mean_pipeline_fps": 4.779886578561316,
+        "median_peak_rss_mib": 164.57421875,
+        "mean_stage_ms": {
+          "decode_jpeg": 12.432937,
+          "preprocess": 7.066600395833333,
+          "inference": 170.99879897916665,
+          "postprocess": 18.71164875
+        }
+      },
+      {
+        "model": "yunet",
+        "size": 640,
+        "engine": "openvino",
+        "threads": 4,
+        "accuracy": {
+          "dataset": "WIDER FACE validation subset",
+          "images": 240,
+          "AP_0.50_0.95": 0.27761135870171555,
+          "AP_0.50": 0.5518616947564785,
+          "scope": "COCO bbox evaluation on the declared subset"
+        },
+        "median_pipeline_ms": 97.33368250000001,
+        "p95_pipeline_ms": 141.797059,
+        "mean_pipeline_fps": 9.616483209014628,
+        "median_peak_rss_mib": 169.359375,
+        "mean_stage_ms": {
+          "decode_jpeg": 12.38341290625,
+          "preprocess": 6.03201684375,
+          "inference": 66.92997182291667,
+          "postprocess": 18.642717395833333
+        }
+      }
+    ],
+    "rejected_attempts": 0
+  },
+  "orin": {
+    "qualification": [
+      {
+        "name": "yunet-320-onnxruntime-1t",
+        "passed": true
+      },
+      {
+        "name": "yunet-320-onnxruntime-4t",
+        "passed": true
+      },
+      {
+        "name": "yunet-320-opencv-1t",
+        "passed": true
+      },
+      {
+        "name": "yunet-320-opencv-4t",
+        "passed": true
+      },
+      {
+        "name": "yunet-320-openvino-1t",
+        "passed": true
+      },
+      {
+        "name": "yunet-320-openvino-4t",
+        "passed": true
+      },
+      {
+        "name": "yunet-640-onnxruntime-1t",
+        "passed": true
+      },
+      {
+        "name": "yunet-640-onnxruntime-4t",
+        "passed": true
+      },
+      {
+        "name": "yunet-640-opencv-1t",
+        "passed": true
+      },
+      {
+        "name": "yunet-640-opencv-4t",
+        "passed": true
+      },
+      {
+        "name": "yunet-640-openvino-1t",
+        "passed": true
+      },
+      {
+        "name": "yunet-640-openvino-4t",
+        "passed": true
+      },
+      {
+        "name": "yolox-640-onnxruntime-1t",
+        "passed": true
+      },
+      {
+        "name": "yolox-640-onnxruntime-4t",
+        "passed": true
+      },
+      {
+        "name": "yolox-640-opencv-1t",
+        "passed": true
+      },
+      {
+        "name": "yolox-640-opencv-4t",
+        "passed": true
+      },
+      {
+        "name": "yolox-640-openvino-1t",
+        "passed": true
+      },
+      {
+        "name": "yolox-640-openvino-4t",
+        "passed": true
+      }
+    ],
+    "report": [
+      {
+        "model": "yolox",
+        "size": 640,
+        "engine": "onnxruntime",
+        "threads": 1,
+        "accuracy": {
+          "dataset": "COCO val2017",
+          "images": 240,
+          "AP_0.50_0.95": 0.4238592576607921,
+          "AP_0.50": 0.5740935430617389,
+          "scope": "COCO bbox evaluation on the declared subset"
+        },
+        "median_pipeline_ms": 1019.8001605,
+        "p95_pipeline_ms": 1030.3365450000001,
+        "mean_pipeline_fps": 0.9793349901943388,
+        "median_peak_rss_mib": 219.029296875,
+        "mean_stage_ms": {
+          "decode_jpeg": 3.8369405104166665,
+          "preprocess": 1.6216292708333333,
+          "inference": 1012.0009253645834,
+          "postprocess": 3.64156834375
+        }
+      },
+      {
+        "model": "yolox",
+        "size": 640,
+        "engine": "onnxruntime",
+        "threads": 4,
+        "accuracy": {
+          "dataset": "COCO val2017",
+          "images": 240,
+          "AP_0.50_0.95": 0.4238592576607921,
+          "AP_0.50": 0.5740935430617389,
+          "scope": "COCO bbox evaluation on the declared subset"
+        },
+        "median_pipeline_ms": 287.69694400000003,
+        "p95_pipeline_ms": 292.25066050000004,
+        "mean_pipeline_fps": 3.4722268538674177,
+        "median_peak_rss_mib": 223.587890625,
+        "mean_stage_ms": {
+          "decode_jpeg": 3.83198078125,
+          "preprocess": 1.5096871354166668,
+          "inference": 279.07986404166667,
+          "postprocess": 3.578083875
+        }
+      },
+      {
+        "model": "yolox",
+        "size": 640,
+        "engine": "opencv",
+        "threads": 1,
+        "accuracy": {
+          "dataset": "COCO val2017",
+          "images": 240,
+          "AP_0.50_0.95": 0.4238591920730428,
+          "AP_0.50": 0.5740935430617389,
+          "scope": "COCO bbox evaluation on the declared subset"
+        },
+        "median_pipeline_ms": 1398.7099050000002,
+        "p95_pipeline_ms": 1405.4891389999998,
+        "mean_pipeline_fps": 0.7149483842823314,
+        "median_peak_rss_mib": 166.04296875,
+        "mean_stage_ms": {
+          "decode_jpeg": 3.80505759375,
+          "preprocess": 1.4904975625,
+          "inference": 1389.9600170520832,
+          "postprocess": 3.4467984583333333
+        }
+      },
+      {
+        "model": "yolox",
+        "size": 640,
+        "engine": "opencv",
+        "threads": 4,
+        "accuracy": {
+          "dataset": "COCO val2017",
+          "images": 240,
+          "AP_0.50_0.95": 0.4238591920730428,
+          "AP_0.50": 0.5740935430617389,
+          "scope": "COCO bbox evaluation on the declared subset"
+        },
+        "median_pipeline_ms": 378.023794,
+        "p95_pipeline_ms": 381.75001025,
+        "mean_pipeline_fps": 2.650790128901203,
+        "median_peak_rss_mib": 169.919921875,
+        "mean_stage_ms": {
+          "decode_jpeg": 3.8164070208333336,
+          "preprocess": 1.4332819270833332,
+          "inference": 368.537492625,
+          "postprocess": 3.458828625
+        }
+      },
+      {
+        "model": "yolox",
+        "size": 640,
+        "engine": "openvino",
+        "threads": 1,
+        "accuracy": {
+          "dataset": "COCO val2017",
+          "images": 240,
+          "AP_0.50_0.95": 0.4238591920730428,
+          "AP_0.50": 0.5740935430617389,
+          "scope": "COCO bbox evaluation on the declared subset"
+        },
+        "median_pipeline_ms": 709.3658525000001,
+        "p95_pipeline_ms": 713.6987965000001,
+        "mean_pipeline_fps": 1.4097318479701981,
+        "median_peak_rss_mib": 467.123046875,
+        "mean_stage_ms": {
+          "decode_jpeg": 3.8439369375,
+          "preprocess": 1.4588054375,
+          "inference": 700.3801266875,
+          "postprocess": 3.6718932916666667
+        }
+      },
+      {
+        "model": "yolox",
+        "size": 640,
+        "engine": "openvino",
+        "threads": 4,
+        "accuracy": {
+          "dataset": "COCO val2017",
+          "images": 240,
+          "AP_0.50_0.95": 0.4238591920730428,
+          "AP_0.50": 0.5740935430617389,
+          "scope": "COCO bbox evaluation on the declared subset"
+        },
+        "median_pipeline_ms": 219.1969915,
+        "p95_pipeline_ms": 223.29448549999998,
+        "mean_pipeline_fps": 4.560729192608828,
+        "median_peak_rss_mib": 470.21875,
+        "mean_stage_ms": {
+          "decode_jpeg": 3.8313157916666665,
+          "preprocess": 1.3741665,
+          "inference": 210.41152773958333,
+          "postprocess": 3.6461730625
+        }
+      },
+      {
+        "model": "yunet",
+        "size": 320,
+        "engine": "onnxruntime",
+        "threads": 1,
+        "accuracy": {
+          "dataset": "WIDER FACE validation subset",
+          "images": 240,
+          "AP_0.50_0.95": 0.14804689295900647,
+          "AP_0.50": 0.3271342293782567,
+          "scope": "COCO bbox evaluation on the declared subset"
+        },
+        "median_pipeline_ms": 19.648804,
+        "p95_pipeline_ms": 24.059647000000002,
+        "mean_pipeline_fps": 50.17516261640846,
+        "median_peak_rss_mib": 106.609375,
+        "mean_stage_ms": {
+          "decode_jpeg": 5.41000846875,
+          "preprocess": 1.1644886666666667,
+          "inference": 9.9772066875,
+          "postprocess": 3.3784757291666665
+        }
+      },
+      {
+        "model": "yunet",
+        "size": 320,
+        "engine": "onnxruntime",
+        "threads": 4,
+        "accuracy": {
+          "dataset": "WIDER FACE validation subset",
+          "images": 240,
+          "AP_0.50_0.95": 0.14804689295900647,
+          "AP_0.50": 0.3271342293782567,
+          "scope": "COCO bbox evaluation on the declared subset"
+        },
+        "median_pipeline_ms": 14.0472745,
+        "p95_pipeline_ms": 18.315195499999998,
+        "mean_pipeline_fps": 69.99827572372432,
+        "median_peak_rss_mib": 109.626953125,
+        "mean_stage_ms": {
+          "decode_jpeg": 5.339173270833333,
+          "preprocess": 1.1297021666666667,
+          "inference": 4.492912416666667,
+          "postprocess": 3.3242783333333334
+        }
+      },
+      {
+        "model": "yunet",
+        "size": 320,
+        "engine": "opencv",
+        "threads": 1,
+        "accuracy": {
+          "dataset": "WIDER FACE validation subset",
+          "images": 240,
+          "AP_0.50_0.95": 0.14804689295900647,
+          "AP_0.50": 0.3271342293782567,
+          "scope": "COCO bbox evaluation on the declared subset"
+        },
+        "median_pipeline_ms": 22.8697415,
+        "p95_pipeline_ms": 28.332160250000005,
+        "mean_pipeline_fps": 42.37607987460939,
+        "median_peak_rss_mib": 79.208984375,
+        "mean_stage_ms": {
+          "decode_jpeg": 5.41551446875,
+          "preprocess": 1.1962523125,
+          "inference": 13.636311114583334,
+          "postprocess": 3.3501407916666666
+        }
+      },
+      {
+        "model": "yunet",
+        "size": 320,
+        "engine": "opencv",
+        "threads": 4,
+        "accuracy": {
+          "dataset": "WIDER FACE validation subset",
+          "images": 240,
+          "AP_0.50_0.95": 0.14804689295900647,
+          "AP_0.50": 0.3271342293782567,
+          "scope": "COCO bbox evaluation on the declared subset"
+        },
+        "median_pipeline_ms": 14.1735475,
+        "p95_pipeline_ms": 19.23483425,
+        "mean_pipeline_fps": 68.16582743728335,
+        "median_peak_rss_mib": 83.724609375,
+        "mean_stage_ms": {
+          "decode_jpeg": 5.398316041666667,
+          "preprocess": 1.18971975,
+          "inference": 4.808700583333333,
+          "postprocess": 3.2733708854166665
+        }
+      },
+      {
+        "model": "yunet",
+        "size": 320,
+        "engine": "openvino",
+        "threads": 1,
+        "accuracy": {
+          "dataset": "WIDER FACE validation subset",
+          "images": 240,
+          "AP_0.50_0.95": 0.14804689295900647,
+          "AP_0.50": 0.3271342293782567,
+          "scope": "COCO bbox evaluation on the declared subset"
+        },
+        "median_pipeline_ms": 21.889382,
+        "p95_pipeline_ms": 27.831875249999996,
+        "mean_pipeline_fps": 45.29812290736386,
+        "median_peak_rss_mib": 142.833984375,
+        "mean_stage_ms": {
+          "decode_jpeg": 5.576322635416667,
+          "preprocess": 1.1751799791666668,
+          "inference": 11.951094052083334,
+          "postprocess": 3.37337328125
+        }
+      },
+      {
+        "model": "yunet",
+        "size": 320,
+        "engine": "openvino",
+        "threads": 4,
+        "accuracy": {
+          "dataset": "WIDER FACE validation subset",
+          "images": 240,
+          "AP_0.50_0.95": 0.14804689295900647,
+          "AP_0.50": 0.3271342293782567,
+          "scope": "COCO bbox evaluation on the declared subset"
+        },
+        "median_pipeline_ms": 15.6780795,
+        "p95_pipeline_ms": 20.5381165,
+        "mean_pipeline_fps": 62.509033694856505,
+        "median_peak_rss_mib": 143.1484375,
+        "mean_stage_ms": {
+          "decode_jpeg": 5.385359239583333,
+          "preprocess": 1.1373795833333333,
+          "inference": 6.0916844375,
+          "postprocess": 3.3832644479166665
+        }
+      },
+      {
+        "model": "yunet",
+        "size": 640,
+        "engine": "onnxruntime",
+        "threads": 1,
+        "accuracy": {
+          "dataset": "WIDER FACE validation subset",
+          "images": 240,
+          "AP_0.50_0.95": 0.27761135870171555,
+          "AP_0.50": 0.5518616947564785,
+          "scope": "COCO bbox evaluation on the declared subset"
+        },
+        "median_pipeline_ms": 51.397365,
+        "p95_pipeline_ms": 70.04213825,
+        "mean_pipeline_fps": 18.74745687085934,
+        "median_peak_rss_mib": 132.201171875,
+        "mean_stage_ms": {
+          "decode_jpeg": 5.138339729166667,
+          "preprocess": 2.0367081666666667,
+          "inference": 39.823653427083336,
+          "postprocess": 6.34186678125
+        }
+      },
+      {
+        "model": "yunet",
+        "size": 640,
+        "engine": "onnxruntime",
+        "threads": 4,
+        "accuracy": {
+          "dataset": "WIDER FACE validation subset",
+          "images": 240,
+          "AP_0.50_0.95": 0.27761135870171555,
+          "AP_0.50": 0.5518616947564785,
+          "scope": "COCO bbox evaluation on the declared subset"
+        },
+        "median_pipeline_ms": 27.6241455,
+        "p95_pipeline_ms": 46.58458675,
+        "mean_pipeline_fps": 33.840162893261905,
+        "median_peak_rss_mib": 138.9609375,
+        "mean_stage_ms": {
+          "decode_jpeg": 5.12485828125,
+          "preprocess": 1.7447088645833333,
+          "inference": 16.388846572916666,
+          "postprocess": 6.2922714583333335
+        }
+      },
+      {
+        "model": "yunet",
+        "size": 640,
+        "engine": "opencv",
+        "threads": 1,
+        "accuracy": {
+          "dataset": "WIDER FACE validation subset",
+          "images": 240,
+          "AP_0.50_0.95": 0.27761135870171555,
+          "AP_0.50": 0.5518616947564785,
+          "scope": "COCO bbox evaluation on the declared subset"
+        },
+        "median_pipeline_ms": 63.79455,
+        "p95_pipeline_ms": 77.82416575,
+        "mean_pipeline_fps": 15.244824044508457,
+        "median_peak_rss_mib": 106.251953125,
+        "mean_stage_ms": {
+          "decode_jpeg": 5.292226395833333,
+          "preprocess": 2.0958128541666667,
+          "inference": 52.22872811458333,
+          "postprocess": 5.979266875
+        }
+      },
+      {
+        "model": "yunet",
+        "size": 640,
+        "engine": "opencv",
+        "threads": 4,
+        "accuracy": {
+          "dataset": "WIDER FACE validation subset",
+          "images": 240,
+          "AP_0.50_0.95": 0.27761135870171555,
+          "AP_0.50": 0.5518616947564785,
+          "scope": "COCO bbox evaluation on the declared subset"
+        },
+        "median_pipeline_ms": 29.1719005,
+        "p95_pipeline_ms": 43.60810025,
+        "mean_pipeline_fps": 32.287637637898435,
+        "median_peak_rss_mib": 111.236328125,
+        "mean_stage_ms": {
+          "decode_jpeg": 5.372846145833333,
+          "preprocess": 1.8829565833333333,
+          "inference": 17.73365145833333,
+          "postprocess": 5.982152072916667
+        }
+      },
+      {
+        "model": "yunet",
+        "size": 640,
+        "engine": "openvino",
+        "threads": 1,
+        "accuracy": {
+          "dataset": "WIDER FACE validation subset",
+          "images": 240,
+          "AP_0.50_0.95": 0.27761135870171555,
+          "AP_0.50": 0.5518616947564785,
+          "scope": "COCO bbox evaluation on the declared subset"
+        },
+        "median_pipeline_ms": 53.493894999999995,
+        "p95_pipeline_ms": 66.85257825,
+        "mean_pipeline_fps": 18.09303446918245,
+        "median_peak_rss_mib": 166.642578125,
+        "mean_stage_ms": {
+          "decode_jpeg": 5.272715729166667,
+          "preprocess": 2.0737610416666667,
+          "inference": 41.54564979166666,
+          "postprocess": 6.3777620625
+        }
+      },
+      {
+        "model": "yunet",
+        "size": 640,
+        "engine": "openvino",
+        "threads": 4,
+        "accuracy": {
+          "dataset": "WIDER FACE validation subset",
+          "images": 240,
+          "AP_0.50_0.95": 0.27761135870171555,
+          "AP_0.50": 0.5518616947564785,
+          "scope": "COCO bbox evaluation on the declared subset"
+        },
+        "median_pipeline_ms": 30.200979,
+        "p95_pipeline_ms": 43.694435250000005,
+        "mean_pipeline_fps": 31.195874396304383,
+        "median_peak_rss_mib": 167.64453125,
+        "mean_stage_ms": {
+          "decode_jpeg": 5.25724796875,
+          "preprocess": 1.8697296145833333,
+          "inference": 18.571626375,
+          "postprocess": 6.356916822916667
+        }
+      }
+    ],
+    "rejected_attempts": 0
+  },
+  "pi4": {
+    "qualification": [
+      {
+        "name": "yunet-320-onnxruntime-1t",
+        "passed": true
+      },
+      {
+        "name": "yunet-320-onnxruntime-4t",
+        "passed": true
+      },
+      {
+        "name": "yunet-320-opencv-1t",
+        "passed": true
+      },
+      {
+        "name": "yunet-320-opencv-4t",
+        "passed": true
+      },
+      {
+        "name": "yunet-320-openvino-1t",
+        "passed": true
+      },
+      {
+        "name": "yunet-320-openvino-4t",
+        "passed": true
+      },
+      {
+        "name": "yunet-640-onnxruntime-1t",
+        "passed": true
+      },
+      {
+        "name": "yunet-640-onnxruntime-4t",
+        "passed": true
+      },
+      {
+        "name": "yunet-640-opencv-1t",
+        "passed": true
+      },
+      {
+        "name": "yunet-640-opencv-4t",
+        "passed": true
+      },
+      {
+        "name": "yunet-640-openvino-1t",
+        "passed": true
+      },
+      {
+        "name": "yunet-640-openvino-4t",
+        "passed": true
+      },
+      {
+        "name": "yolox-640-onnxruntime-1t",
+        "passed": true
+      },
+      {
+        "name": "yolox-640-onnxruntime-4t",
+        "passed": true
+      },
+      {
+        "name": "yolox-640-opencv-1t",
+        "passed": true
+      },
+      {
+        "name": "yolox-640-opencv-4t",
+        "passed": true
+      },
+      {
+        "name": "yolox-640-openvino-1t",
+        "passed": true
+      },
+      {
+        "name": "yolox-640-openvino-4t",
+        "passed": true
+      }
+    ],
+    "report": [
+      {
+        "model": "yolox",
+        "size": 640,
+        "engine": "onnxruntime",
+        "threads": 1,
+        "accuracy": {
+          "dataset": "COCO val2017",
+          "images": 240,
+          "AP_0.50_0.95": 0.4238592576607921,
+          "AP_0.50": 0.5740935430617389,
+          "scope": "COCO bbox evaluation on the declared subset"
+        },
+        "median_pipeline_ms": 3791.81799,
+        "p95_pipeline_ms": 4006.04918875,
+        "mean_pipeline_fps": 0.2606910065955808,
+        "median_peak_rss_mib": 217.25390625,
+        "mean_stage_ms": {
+          "decode_jpeg": 8.209103260416667,
+          "preprocess": 6.230712635416667,
+          "inference": 3812.2390146458333,
+          "postprocess": 9.280119708333334
+        }
+      },
+      {
+        "model": "yolox",
+        "size": 640,
+        "engine": "onnxruntime",
+        "threads": 4,
+        "accuracy": {
+          "dataset": "COCO val2017",
+          "images": 240,
+          "AP_0.50_0.95": 0.4238592576607921,
+          "AP_0.50": 0.5740935430617389,
+          "scope": "COCO bbox evaluation on the declared subset"
+        },
+        "median_pipeline_ms": 1323.0959480000001,
+        "p95_pipeline_ms": 1354.3741997500001,
+        "mean_pipeline_fps": 0.7557805782821154,
+        "median_peak_rss_mib": 217.830078125,
+        "mean_stage_ms": {
+          "decode_jpeg": 8.23539165625,
+          "preprocess": 5.74403903125,
+          "inference": 1299.8402066770832,
+          "postprocess": 9.315712677083335
+        }
+      },
+      {
+        "model": "yolox",
+        "size": 640,
+        "engine": "opencv",
+        "threads": 1,
+        "accuracy": {
+          "dataset": "COCO val2017",
+          "images": 240,
+          "AP_0.50_0.95": 0.4238591920730428,
+          "AP_0.50": 0.5740935430617389,
+          "scope": "COCO bbox evaluation on the declared subset"
+        },
+        "median_pipeline_ms": 5380.7211585000005,
+        "p95_pipeline_ms": 5399.03109425,
+        "mean_pipeline_fps": 0.18612585633343354,
+        "median_peak_rss_mib": 165.859375,
+        "mean_stage_ms": {
+          "decode_jpeg": 8.19690209375,
+          "preprocess": 5.547653479166667,
+          "inference": 5350.15051921875,
+          "postprocess": 8.81358428125
+        }
+      },
+      {
+        "model": "yolox",
+        "size": 640,
+        "engine": "opencv",
+        "threads": 4,
+        "accuracy": {
+          "dataset": "COCO val2017",
+          "images": 240,
+          "AP_0.50_0.95": 0.4238591920730428,
+          "AP_0.50": 0.5740935430617389,
+          "scope": "COCO bbox evaluation on the declared subset"
+        },
+        "median_pipeline_ms": 1511.97232,
+        "p95_pipeline_ms": 1528.0938214999999,
+        "mean_pipeline_fps": 0.6603673265497869,
+        "median_peak_rss_mib": 166.279296875,
+        "mean_stage_ms": {
+          "decode_jpeg": 8.186851385416666,
+          "preprocess": 5.374875989583333,
+          "inference": 1491.8246443125,
+          "postprocess": 8.922346802083334
+        }
+      },
+      {
+        "model": "yolox",
+        "size": 640,
+        "engine": "openvino",
+        "threads": 1,
+        "accuracy": {
+          "dataset": "COCO val2017",
+          "images": 240,
+          "AP_0.50_0.95": 0.4238591920730428,
+          "AP_0.50": 0.5740935430617389,
+          "scope": "COCO bbox evaluation on the declared subset"
+        },
+        "median_pipeline_ms": 2659.73852,
+        "p95_pipeline_ms": 2675.6888205,
+        "mean_pipeline_fps": 0.37614697100893446,
+        "median_peak_rss_mib": 455.787109375,
+        "mean_stage_ms": {
+          "decode_jpeg": 8.28387678125,
+          "preprocess": 5.463051020833333,
+          "inference": 2635.81311484375,
+          "postprocess": 8.97525625
+        }
+      },
+      {
+        "model": "yolox",
+        "size": 640,
+        "engine": "openvino",
+        "threads": 4,
+        "accuracy": {
+          "dataset": "COCO val2017",
+          "images": 240,
+          "AP_0.50_0.95": 0.4238591920730428,
+          "AP_0.50": 0.5740935430617389,
+          "scope": "COCO bbox evaluation on the declared subset"
+        },
+        "median_pipeline_ms": 878.459454,
+        "p95_pipeline_ms": 893.93930325,
+        "mean_pipeline_fps": 1.1362191528908747,
+        "median_peak_rss_mib": 456.15234375,
+        "mean_stage_ms": {
+          "decode_jpeg": 8.230044708333333,
+          "preprocess": 5.221098614583333,
+          "inference": 857.5983569791666,
+          "postprocess": 9.062401927083334
+        }
+      },
+      {
+        "model": "yunet",
+        "size": 320,
+        "engine": "onnxruntime",
+        "threads": 1,
+        "accuracy": {
+          "dataset": "WIDER FACE validation subset",
+          "images": 240,
+          "AP_0.50_0.95": 0.14804689295900647,
+          "AP_0.50": 0.3271342293782567,
+          "scope": "COCO bbox evaluation on the declared subset"
+        },
+        "median_pipeline_ms": 66.889601,
+        "p95_pipeline_ms": 78.63361475,
+        "mean_pipeline_fps": 14.77489244436976,
+        "median_peak_rss_mib": 106.865234375,
+        "mean_stage_ms": {
+          "decode_jpeg": 13.248187552083333,
+          "preprocess": 3.3401442604166665,
+          "inference": 42.43395921875,
+          "postprocess": 8.660096760416666
+        }
+      },
+      {
+        "model": "yunet",
+        "size": 320,
+        "engine": "onnxruntime",
+        "threads": 4,
+        "accuracy": {
+          "dataset": "WIDER FACE validation subset",
+          "images": 240,
+          "AP_0.50_0.95": 0.14804689295900647,
+          "AP_0.50": 0.3271342293782567,
+          "scope": "COCO bbox evaluation on the declared subset"
+        },
+        "median_pipeline_ms": 49.917426500000005,
+        "p95_pipeline_ms": 61.06068574999999,
+        "mean_pipeline_fps": 19.670809648037576,
+        "median_peak_rss_mib": 107.240234375,
+        "mean_stage_ms": {
+          "decode_jpeg": 13.35155921875,
+          "preprocess": 3.2953616875,
+          "inference": 25.64744865625,
+          "postprocess": 8.542378791666666
+        }
+      },
+      {
+        "model": "yunet",
+        "size": 320,
+        "engine": "opencv",
+        "threads": 1,
+        "accuracy": {
+          "dataset": "WIDER FACE validation subset",
+          "images": 240,
+          "AP_0.50_0.95": 0.14804689295900647,
+          "AP_0.50": 0.3271342293782567,
+          "scope": "COCO bbox evaluation on the declared subset"
+        },
+        "median_pipeline_ms": 73.1657715,
+        "p95_pipeline_ms": 87.0652335,
+        "mean_pipeline_fps": 13.430621539880516,
+        "median_peak_rss_mib": 77.953125,
+        "mean_stage_ms": {
+          "decode_jpeg": 13.021549604166665,
+          "preprocess": 3.3926420729166664,
+          "inference": 49.541382875,
+          "postprocess": 8.50114340625
+        }
+      },
+      {
+        "model": "yunet",
+        "size": 320,
+        "engine": "opencv",
+        "threads": 4,
+        "accuracy": {
+          "dataset": "WIDER FACE validation subset",
+          "images": 240,
+          "AP_0.50_0.95": 0.14804689295900647,
+          "AP_0.50": 0.3271342293782567,
+          "scope": "COCO bbox evaluation on the declared subset"
+        },
+        "median_pipeline_ms": 44.6223035,
+        "p95_pipeline_ms": 58.37782924999999,
+        "mean_pipeline_fps": 21.71309139344829,
+        "median_peak_rss_mib": 77.830078125,
+        "mean_stage_ms": {
+          "decode_jpeg": 12.918713697916665,
+          "preprocess": 3.236562875,
+          "inference": 21.354323229166667,
+          "postprocess": 8.545564885416667
+        }
+      },
+      {
+        "model": "yunet",
+        "size": 320,
+        "engine": "openvino",
+        "threads": 1,
+        "accuracy": {
+          "dataset": "WIDER FACE validation subset",
+          "images": 240,
+          "AP_0.50_0.95": 0.14804689295900647,
+          "AP_0.50": 0.3271342293782567,
+          "scope": "COCO bbox evaluation on the declared subset"
+        },
+        "median_pipeline_ms": 65.1821235,
+        "p95_pipeline_ms": 77.75644525,
+        "mean_pipeline_fps": 15.276034581778244,
+        "median_peak_rss_mib": 141.3984375,
+        "mean_stage_ms": {
+          "decode_jpeg": 13.404676802083333,
+          "preprocess": 3.3024674270833336,
+          "inference": 40.18226082291667,
+          "postprocess": 8.572609625
+        }
+      },
+      {
+        "model": "yunet",
+        "size": 320,
+        "engine": "openvino",
+        "threads": 4,
+        "accuracy": {
+          "dataset": "WIDER FACE validation subset",
+          "images": 240,
+          "AP_0.50_0.95": 0.14804689295900647,
+          "AP_0.50": 0.3271342293782567,
+          "scope": "COCO bbox evaluation on the declared subset"
+        },
+        "median_pipeline_ms": 48.75269,
+        "p95_pipeline_ms": 60.85672975,
+        "mean_pipeline_fps": 20.50793083491658,
+        "median_peak_rss_mib": 143.76171875,
+        "mean_stage_ms": {
+          "decode_jpeg": 13.561838666666667,
+          "preprocess": 3.25717321875,
+          "inference": 23.31723496875,
+          "postprocess": 8.625376541666666
+        }
+      },
+      {
+        "model": "yunet",
+        "size": 640,
+        "engine": "onnxruntime",
+        "threads": 1,
+        "accuracy": {
+          "dataset": "WIDER FACE validation subset",
+          "images": 240,
+          "AP_0.50_0.95": 0.27761135870171555,
+          "AP_0.50": 0.5518616947564785,
+          "scope": "COCO bbox evaluation on the declared subset"
+        },
+        "median_pipeline_ms": 212.077708,
+        "p95_pipeline_ms": 262.11387325,
+        "mean_pipeline_fps": 4.591064242092744,
+        "median_peak_rss_mib": 132.38671875,
+        "mean_stage_ms": {
+          "decode_jpeg": 12.0178336875,
+          "preprocess": 7.143706770833333,
+          "inference": 181.73675908333334,
+          "postprocess": 16.91612153125
+        }
+      },
+      {
+        "model": "yunet",
+        "size": 640,
+        "engine": "onnxruntime",
+        "threads": 4,
+        "accuracy": {
+          "dataset": "WIDER FACE validation subset",
+          "images": 240,
+          "AP_0.50_0.95": 0.27761135870171555,
+          "AP_0.50": 0.5518616947564785,
+          "scope": "COCO bbox evaluation on the declared subset"
+        },
+        "median_pipeline_ms": 132.0216345,
+        "p95_pipeline_ms": 182.74105875,
+        "mean_pipeline_fps": 7.280634788372511,
+        "median_peak_rss_mib": 132.61328125,
+        "mean_stage_ms": {
+          "decode_jpeg": 12.048809552083334,
+          "preprocess": 6.78227228125,
+          "inference": 101.76157898958333,
+          "postprocess": 16.758000083333332
+        }
+      },
+      {
+        "model": "yunet",
+        "size": 640,
+        "engine": "opencv",
+        "threads": 1,
+        "accuracy": {
+          "dataset": "WIDER FACE validation subset",
+          "images": 240,
+          "AP_0.50_0.95": 0.27761135870171555,
+          "AP_0.50": 0.5518616947564785,
+          "scope": "COCO bbox evaluation on the declared subset"
+        },
+        "median_pipeline_ms": 226.4949155,
+        "p95_pipeline_ms": 266.56462025,
+        "mean_pipeline_fps": 4.324445155945005,
+        "median_peak_rss_mib": 106.93359375,
+        "mean_stage_ms": {
+          "decode_jpeg": 12.609182510416666,
+          "preprocess": 7.537553916666667,
+          "inference": 194.73784297916666,
+          "postprocess": 16.358959114583335
+        }
+      },
+      {
+        "model": "yunet",
+        "size": 640,
+        "engine": "opencv",
+        "threads": 4,
+        "accuracy": {
+          "dataset": "WIDER FACE validation subset",
+          "images": 240,
+          "AP_0.50_0.95": 0.27761135870171555,
+          "AP_0.50": 0.5518616947564785,
+          "scope": "COCO bbox evaluation on the declared subset"
+        },
+        "median_pipeline_ms": 127.0251375,
+        "p95_pipeline_ms": 168.72984100000002,
+        "mean_pipeline_fps": 7.530195196173833,
+        "median_peak_rss_mib": 106.970703125,
+        "mean_stage_ms": {
+          "decode_jpeg": 12.442465958333335,
+          "preprocess": 6.6264693645833335,
+          "inference": 97.23992942708333,
+          "postprocess": 16.489817614583334
+        }
+      },
+      {
+        "model": "yunet",
+        "size": 640,
+        "engine": "openvino",
+        "threads": 1,
+        "accuracy": {
+          "dataset": "WIDER FACE validation subset",
+          "images": 240,
+          "AP_0.50_0.95": 0.27761135870171555,
+          "AP_0.50": 0.5518616947564785,
+          "scope": "COCO bbox evaluation on the declared subset"
+        },
+        "median_pipeline_ms": 184.667165,
+        "p95_pipeline_ms": 224.40371624999997,
+        "mean_pipeline_fps": 5.2804106914661135,
+        "median_peak_rss_mib": 165.337890625,
+        "mean_stage_ms": {
+          "decode_jpeg": 12.625319104166666,
+          "preprocess": 7.882563,
+          "inference": 151.87937184375,
+          "postprocess": 16.9919550625
+        }
+      },
+      {
+        "model": "yunet",
+        "size": 640,
+        "engine": "openvino",
+        "threads": 4,
+        "accuracy": {
+          "dataset": "WIDER FACE validation subset",
+          "images": 240,
+          "AP_0.50_0.95": 0.27761135870171555,
+          "AP_0.50": 0.5518616947564785,
+          "scope": "COCO bbox evaluation on the declared subset"
+        },
+        "median_pipeline_ms": 115.32774850000001,
+        "p95_pipeline_ms": 154.99840875,
+        "mean_pipeline_fps": 8.41321130830932,
+        "median_peak_rss_mib": 165.6875,
+        "mean_stage_ms": {
+          "decode_jpeg": 12.573748802083333,
+          "preprocess": 6.989229979166667,
+          "inference": 82.25063235416667,
+          "postprocess": 17.047066833333332
+        }
+      }
+    ],
+    "rejected_attempts": 0
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "board": "orin",
+  "inputs": "assets/inputs.npz",
+  "models": [
+    "convnext_tiny"
+  ],
+  "seeds": {
+    "A": 23057,
+    "screen": 97973,
+    "B": 54121
+  },
+  "cases": {
+    "convnext_tiny": {
+      "onnxruntime": "assets/public-classification/models/convnext_tiny.onnx",
+      "opencv": "assets/public-classification/overrides/opencv/convnext_tiny.onnx",
+      "openvino": "assets/public-classification/models/convnext_tiny.onnx",
+      "mnn": "assets/public-classification/models/convnext_tiny.onnx",
+      "ncnn": "assets/public-classification/models/convnext_tiny.onnx",
+      "litert": "assets/public-classification/models/convnext_tiny.onnx",
+      "pytorch": "assets/public-classification/models/convnext_tiny.onnx",
+      "executorch": "assets/public-classification/models/convnext_tiny.onnx"
+    }
+  },
+  "versions": {
+    "numpy": "2.5.5",
+    "onnx": "1.23.2",
+    "onnxruntime": "1.32.0",
+    "opencv-python-headless": "5.1.0.95",
+    "openvino": "2026.4.1",
+    "MNN": "3.6.2",
+    "ncnn": "1.0.20261020",
+    "ai-edge-litert": "2.4.1",
+    "torch": "2.15.0+cpu",
+    "executorch": "1.6.0+cpu"
+  },
+  "files": {
+    "assets/inputs.npz": "05a9c4e1e5ef12863ace23a98d3f4b3f7e472c22ec7fe0eb35133860aeaba8f6",
+    "assets/public-classification/models/convnext_tiny.onnx": "7c357659f3040f701b5f69c3f4f4d0520a5b08edb9aa6e0de14b733e8a8efc93",
+    "assets/public-classification/overrides/opencv/convnext_tiny.onnx": "333b2d4288908cf70c3a2ac216444bfd9842a39a1217d5f58d16033591dfbf69",
+    "assets/public-classification/converted/mnn/convnext_tiny.mnn": "0ee3a0bab92ee38a32950714cd9402ffa3adc5b1f492d275adb472a520384497",
+    "assets/public-classification/converted/ncnn/convnext_tiny.bin": "fb6f618a91721aa663478bdaef641374dd0eb3d5e14982b4b7dc1ff45124069d",
+    "assets/public-classification/converted/ncnn/convnext_tiny.param": "f6619131371ca7a11e2a7bddfa57d9aacffb7b9d2261fc6d09ae0c0c93ec7695",
+    "assets/public-classification/converted/litert/convnext_tiny.tflite": "ece839c5581202890c8532fd9ca85e9769280e1e37f3d58e4d916c1fa5d3f72b",
+    "assets/public-classification/converted/pytorch/convnext_tiny.pt": "f7e9d77036a037732c91eb5ccc665acc2330383fbe3205f4c1fea2aac2c810a2",
+    "assets/public-classification/converted/executorch/convnext_tiny.pte": "b9187d1ad3a1f655398f01f3fd098d46d2d991fc748c63e8d69e6fb7f897c791"
+  }
+}

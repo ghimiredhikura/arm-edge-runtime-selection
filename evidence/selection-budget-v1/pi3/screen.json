@@ -1,0 +1,151 @@
+{
+  "seed": 36097,
+  "blocks": 1,
+  "warmup": 2,
+  "samples": 3,
+  "cases": [
+    [
+      "resnet18",
+      "ncnn"
+    ],
+    [
+      "mobilenet_v3_small",
+      "ncnn"
+    ],
+    [
+      "mobilenet_v3_small",
+      "litert"
+    ],
+    [
+      "repvit_m0_9",
+      "mnn"
+    ],
+    [
+      "repvit_m0_9",
+      "ncnn"
+    ]
+  ],
+  "rows": [
+    {
+      "model": "resnet18",
+      "engine": "ncnn",
+      "threads": 4,
+      "block": 1,
+      "position": 3,
+      "setup_ns": 3597954417,
+      "before": {
+        "temperatures_millideg_c": {
+          "thermal_zone0": "41318"
+        },
+        "frequencies_khz": {
+          "0": "1000000",
+          "1": "1000000",
+          "2": "1000000",
+          "3": "1000000"
+        }
+      },
+      "after": {
+        "temperatures_millideg_c": {
+          "thermal_zone0": "42932"
+        },
+        "frequencies_khz": {
+          "0": "1000000",
+          "1": "1000000",
+          "2": "1000000",
+          "3": "1000000"
+        }
+      },
+      "times": [
+        316303392,
+        313467700,
+        316750842
+      ],
+      "peak_rss_kib": 226740,
+      "worker_wall_ns": 6332191613
+    },
+    {
+      "model": "mobilenet_v3_small",
+      "engine": "litert",
+      "threads": 4,
+      "block": 1,
+      "position": 4,
+      "setup_ns": 74279126,
+      "before": {
+        "temperatures_millideg_c": {
+          "thermal_zone0": "41856"
+        },
+        "frequencies_khz": {
+          "0": "1000000",
+          "1": "1000000",
+          "2": "1000000",
+          "3": "1000000"
+        }
+      },
+      "after": {
+        "temperatures_millideg_c": {
+          "thermal_zone0": "42394"
+        },
+        "frequencies_khz": {
+          "0": "1000000",
+          "1": "1000000",
+          "2": "1000000",
+          "3": "1000000"
+        }
+      },
+      "times": [
+        25034936,
+        24759934,
+        24639048
+      ],
+      "peak_rss_kib": 226740,
+      "worker_wall_ns": 1305425543
+    },
+    {
+      "model": "repvit_m0_9",
+      "engine": "mnn",
+      "threads": 4,
+      "block": 1,
+      "position": 5,
+      "setup_ns": 295866177,
+      "before": {
+        "temperatures_millideg_c": {
+          "thermal_zone0": "42932"
+        },
+        "frequencies_khz": {
+          "0": "1000000",
+          "1": "1000000",
+          "2": "1000000",
+          "3": "1000000"
+        }
+      },
+      "after": {
+        "temperatures_millideg_c": {
+          "thermal_zone0": "44008"
+        },
+        "frequencies_khz": {
+          "0": "1000000",
+          "1": "1000000",
+          "2": "1000000",
+          "3": "1000000"
+        }
+      },
+      "times": [
+        278247321,
+        276063351,
+        278983415
+      ],
+      "peak_rss_kib": 226740,
+      "worker_wall_ns": 2822623357
+    }
+  ],
+  "incomplete": [
+    [
+      "mobilenet_v3_small",
+      "ncnn"
+    ],
+    [
+      "repvit_m0_9",
+      "ncnn"
+    ]
+  ]
+}
