@@ -38,7 +38,7 @@
   },
   "detector-data": {
     "coco-annotations": {
-      "url": "https://images.cocodataset.org/annotations/annotations_trainval2017.zip",
+      "url": "https://s3.amazonaws.com/images.cocodataset.org/annotations/annotations_trainval2017.zip",
       "path": "assets/applications/datasets/coco-annotations.zip",
       "sha256": "113a836d90195ee1f884e704da6304dfaaecff1f023f49b6ca93c4aaae470268",
       "terms": "https://cocodataset.org/dataset/termsofuse.htm"

@@ -14,7 +14,7 @@
     "revision": "48b10fa505aeb51fbd127fc60a5c660040e823b7"
   },
   "coco-annotations.zip": {
-    "url": "http://images.cocodataset.org/annotations/annotations_trainval2017.zip",
+    "url": "https://s3.amazonaws.com/images.cocodataset.org/annotations/annotations_trainval2017.zip",
     "sha256": "113a836d90195ee1f884e704da6304dfaaecff1f023f49b6ca93c4aaae470268",
     "bytes": 252907541
   },

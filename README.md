@@ -32,7 +32,7 @@ The two worker-budget comparisons count choices within 10% of the fastest eligib
 
 ## Repeat measurements on the devices
 
-Prepare the [models and inputs](docs/assets.md) and [device environments](docs/devices.md). Run the relevant command from the repository root.
+Prepare the [models and inputs](docs/assets.md) and [device environments](docs/devices.md), including [ONNX Runtime 1.32.0](docs/devices.md#onnx-runtime-1320). Run the relevant command from the repository root.
 
 | Device | Command |
 | --- | --- |

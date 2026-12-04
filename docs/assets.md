@@ -14,7 +14,7 @@ The [download manifest](../assets/public-downloads.json) records the sources, te
 
 ## Validation inputs
 
-Obtain the [ImageNet](https://www.image-net.org/) validation JPEGs. The [image list](../assets/imagenet.csv) specifies the subset and order. Use the NumPy and OpenCV versions in the [CPU requirements](../requirements/arm-cpu.txt) to prepare the tensors.
+Obtain the ImageNet validation JPEGs from the [official ImageNet challenge on Kaggle](https://www.kaggle.com/competitions/imagenet-object-localization-challenge/data). Sign in and accept the competition terms to access the files. The [image list](../assets/imagenet.csv) specifies the subset and order. Use the NumPy and OpenCV versions in the [CPU requirements](../requirements/arm-cpu.txt) to prepare the tensors.
 
 ```sh
 python scripts/prepare/prepare_inputs.py imagenet /path/to/imagenet-validation assets/inputs.npz
@@ -32,7 +32,7 @@ python scripts/prepare/prepare_inputs.py wider assets/applications/datasets
 
 ## Runtime artifacts
 
-Use [host export pins](../requirements/host-export.txt), CPU PyTorch wheels, and timm 1.0.31, safetensors 0.8.0, ONNX Runtime, OpenCV, and MNN. Set `PNNX` to the [PNNX 20261020](https://github.com/pnnx/pnnx/releases/tag/20261020) executable.
+Use [host export pins](../requirements/host-export.txt), CPU PyTorch wheels, and timm 1.0.31, safetensors 0.8.0, [ONNX Runtime 1.32.0](devices.md#onnx-runtime-1320), OpenCV, and MNN. Set `PNNX` to the [PNNX 20261020](https://github.com/pnnx/pnnx/releases/tag/20261020) executable.
 
 ```sh
 python scripts/prepare/export_public_classifiers.py . --models mobilenet_v3_small repvit_m0_9 convnext_tiny --exec

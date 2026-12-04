@@ -14,7 +14,7 @@ from download_assets import fetch, checksum
 
 SEED = 89108
 COUNT = 240
-COCO = "https://images.cocodataset.org/val2017"
+COCO = "https://s3.amazonaws.com/images.cocodataset.org/val2017"
 
 
 def write(path, obj):

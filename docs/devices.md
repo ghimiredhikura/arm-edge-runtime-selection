@@ -29,8 +29,21 @@ docker run --rm -it --runtime=runc --cpuset-cpus 0-3 \
 
 ```powershell
 python -m pip install -r requirements/mini-cuda.txt
-python -c "import onnxruntime as ort; assert 'CUDAExecutionProvider' in ort.get_available_providers()"
+python -c "import onnxruntime as ort; assert ort.__version__ == '1.32.0' and 'CUDAExecutionProvider' in ort.get_available_providers()"
 ```
+
+### ONNX Runtime 1.32.0
+
+The requirements files install wheels from PyPI. Use [onnxruntime 1.32.0](https://pypi.org/project/onnxruntime/1.32.0/) for CPU runs and [onnxruntime-gpu 1.32.0](https://pypi.org/project/onnxruntime-gpu/1.32.0/) with the pinned CUDA dependencies for the Windows GPU runs. Use separate environments for the two packages.
+
+To install only the CPU runtime in a fresh environment and verify the pin, run:
+
+```sh
+python -m pip install --index-url https://pypi.org/simple --only-binary=:all: onnxruntime==1.32.0
+python -c "import onnxruntime as ort; assert ort.__version__ == '1.32.0'; print(ort.get_available_providers())"
+```
+
+See the [ONNX Runtime documentation](https://onnxruntime.ai/docs/) for supported platforms and execution providers.
 
 ## Pi 3B+
 
